@@ -18,34 +18,34 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="865" y="164" class="muted">上游仓库</text>
 <text x="40" y="224" class="muted">最近 90 天 · 合并时间线</text>
 <path d="M46 293H954" class="line"/>
+<circle cx="637.7" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="647.9" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="658.1" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="688.7" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="760.2" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="760.2" cy="273" r="3.8" fill="#8663bf"/>
-<circle cx="841.8" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="862.2" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="862.2" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="678.5" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="750.0" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="750.0" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="831.6" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="852.0" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="852.0" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="903.0" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="913.2" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="913.2" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="913.2" cy="264" r="3.8" fill="#8663bf"/>
+<circle cx="913.2" cy="255" r="3.8" fill="#8663bf"/>
+<circle cx="913.2" cy="246" r="3.8" fill="#8663bf"/>
+<circle cx="913.2" cy="237" r="3.8" fill="#8663bf"/>
+<text x="913.2" y="217" class="muted" text-anchor="middle">12</text>
 <circle cx="923.4" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="923.4" cy="273" r="3.8" fill="#8663bf"/>
 <circle cx="923.4" cy="264" r="3.8" fill="#8663bf"/>
 <circle cx="923.4" cy="255" r="3.8" fill="#8663bf"/>
 <circle cx="923.4" cy="246" r="3.8" fill="#8663bf"/>
 <circle cx="923.4" cy="237" r="3.8" fill="#8663bf"/>
-<text x="923.4" y="217" class="muted" text-anchor="middle">12</text>
+<text x="923.4" y="217" class="muted" text-anchor="middle">40</text>
 <circle cx="933.6" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="933.6" cy="273" r="3.8" fill="#8663bf"/>
 <circle cx="933.6" cy="264" r="3.8" fill="#8663bf"/>
-<circle cx="933.6" cy="255" r="3.8" fill="#8663bf"/>
-<circle cx="933.6" cy="246" r="3.8" fill="#8663bf"/>
-<circle cx="933.6" cy="237" r="3.8" fill="#8663bf"/>
-<text x="933.6" y="217" class="muted" text-anchor="middle">40</text>
-<circle cx="943.8" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="943.8" cy="273" r="3.8" fill="#8663bf"/>
-<circle cx="943.8" cy="264" r="3.8" fill="#8663bf"/>
-<text x="40" y="318" class="muted mono">08-31</text>
-<text x="960" y="318" class="muted mono" text-anchor="end">11-28</text>
+<text x="40" y="318" class="muted mono">09-01</text>
+<text x="960" y="318" class="muted mono" text-anchor="end">11-29</text>
 <text x="40" y="365" class="muted">上游仓库</text>
 <text x="688" y="365" class="muted" text-anchor="end">已合并</text>
 <text x="806" y="365" class="muted" text-anchor="end">待合并</text>
@@ -63,7 +63,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="495" class="mono" font-size="16" font-weight="600">agentscope-ai/agentscope</text>
 <text x="688" y="495" font-size="17" font-weight="600" text-anchor="end">4</text>
 <text x="806" y="495" font-size="17" text-anchor="end" style="fill:#8061bb">1</text>
-<text x="960" y="495" class="muted mono" text-anchor="end">☆ 36.8k</text>
+<text x="960" y="495" class="muted mono" text-anchor="end">☆ 36.9k</text>
 <path d="M40 522H960" class="line"/>
 <rect x="40" y="545" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="562" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">B</text>
@@ -98,7 +98,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="830" class="mono" font-size="16" font-weight="600">NVIDIA/auto-ontology</text>
 <text x="688" y="830" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="830" font-size="17" text-anchor="end" style="fill:#8061bb">14</text>
-<text x="960" y="830" class="muted mono" text-anchor="end">☆ 16.1k</text>
+<text x="960" y="830" class="muted mono" text-anchor="end">☆ 16.5k</text>
 <path d="M40 857H960" class="line"/>
 <rect x="40" y="880" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="897" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">S</text>
@@ -192,5 +192,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="960" y="1701" class="muted mono" text-anchor="end">☆ 644</text>
 <path d="M40 1728H960" class="line"/>
 <text x="40" y="1766" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
-<text x="960" y="1766" class="muted mono" text-anchor="end">2026-11-28 18:53 (UTC+8)</text>
+<text x="960" y="1766" class="muted mono" text-anchor="end">2026-11-29 02:37 (UTC+8)</text>
 </svg>

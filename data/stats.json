@@ -1,56 +1,56 @@
 {
-  "updated_at": "2026-11-29T15:07:48.741310+08:00",
+  "updated_at": "2026-11-30T00:12:46.938138+08:00",
   "repos": {
     "Tencent/WeKnora": {
-      "stars": 38430,
+      "stars": 38444,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11193,
+      "stars": 11194,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17291,
+      "stars": 17292,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93438,
+      "stars": 93453,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10788,
+      "stars": 10794,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 17100,
+      "stars": 17519,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "Tencent/LoopForge": {
-      "stars": 6147,
+      "stars": 6172,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "agentscope-ai/agentscope": {
-      "stars": 36869,
+      "stars": 36891,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8625,
+      "stars": 8626,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "infiniflow/ragflow": {
-      "stars": 94882,
+      "stars": 94896,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23751,
+      "stars": 23759,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 85924,
+      "stars": 85951,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22420,
+      "stars": 22433,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -58,15 +58,15 @@
       "url": "https://github.com/evalstate/fast-agent"
     },
     "bytedance/trae-agent": {
-      "stars": 12227,
+      "stars": 12226,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16365,
+      "stars": 16366,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162079,
+      "stars": 162107,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -74,7 +74,7 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18003,
+      "stars": 18009,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -1648,6 +1648,62 @@
         "html_url": "https://github.com/Tencent/WeKnora/pull/6177",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/6177.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/6177.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6178,
+      "title": "fix(knowledge): clear removed tags in document details",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6178",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6178",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6178",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6178.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6178.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6179,
+      "title": "fix(client): retain document tags and custom metadata",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6179",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6179",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6179",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6179.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6179.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6180,
+      "title": "feat(knowledge): upload and paste images in manual documents",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6180",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6180",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6180",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6180.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6180.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6181,
+      "title": "fix(client): match the evaluation request and response contract",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6181",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6181",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6181",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6181.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6181.patch",
         "merged_at": null
       }
     },

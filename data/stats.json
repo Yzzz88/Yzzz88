@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-11-29T08:00:28.473077+08:00",
+  "updated_at": "2026-11-29T15:07:48.741310+08:00",
   "repos": {
+    "Tencent/WeKnora": {
+      "stars": 38430,
+      "url": "https://github.com/Tencent/WeKnora"
+    },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11191,
+      "stars": 11193,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17292,
+      "stars": 17291,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93430,
+      "stars": 93438,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
-    "Tencent/WeKnora": {
-      "stars": 38423,
-      "url": "https://github.com/Tencent/WeKnora"
-    },
     "Tencent/BrowserSkill": {
-      "stars": 10784,
+      "stars": 10788,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 16828,
+      "stars": 17100,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "Tencent/LoopForge": {
-      "stars": 6136,
+      "stars": 6147,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "agentscope-ai/agentscope": {
-      "stars": 36856,
+      "stars": 36869,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "bytedance/flowgram.ai": {
@@ -38,19 +38,19 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "infiniflow/ragflow": {
-      "stars": 94871,
+      "stars": 94882,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23743,
+      "stars": 23751,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 85905,
+      "stars": 85924,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22414,
+      "stars": 22420,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -62,11 +62,11 @@
       "url": "https://github.com/bytedance/trae-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16364,
+      "stars": 16365,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162066,
+      "stars": 162079,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -1634,6 +1634,20 @@
         "html_url": "https://github.com/Tencent/WeKnora/pull/6156",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/6156.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/6156.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6177,
+      "title": "fix(knowledge): preserve source metadata in document details",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6177",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6177",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6177",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6177.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6177.patch",
         "merged_at": null
       }
     },

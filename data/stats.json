@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-01T12:59:19.660966+08:00",
+  "updated_at": "2026-12-02T07:42:27.122692+08:00",
   "repos": {
+    "bytedance/trae-agent": {
+      "stars": 12231,
+      "url": "https://github.com/bytedance/trae-agent"
+    },
     "Tencent/WeKnora": {
-      "stars": 38526,
+      "stars": 38592,
       "url": "https://github.com/Tencent/WeKnora"
     },
+    "bytedance/flowgram.ai": {
+      "stars": 8628,
+      "url": "https://github.com/bytedance/flowgram.ai"
+    },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11199,
+      "stars": 11203,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17294,
+      "stars": 17301,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93522,
+      "stars": 93576,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10837,
+      "stars": 10860,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 18261,
+      "stars": 18630,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "Tencent/LoopForge": {
-      "stars": 6349,
+      "stars": 6001,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "agentscope-ai/agentscope": {
-      "stars": 36960,
+      "stars": 37003,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
-    "bytedance/flowgram.ai": {
-      "stars": 8626,
-      "url": "https://github.com/bytedance/flowgram.ai"
-    },
     "infiniflow/ragflow": {
-      "stars": 94972,
+      "stars": 95020,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23786,
+      "stars": 23797,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86019,
+      "stars": 86041,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22459,
+      "stars": 22471,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
       "stars": 3983,
       "url": "https://github.com/evalstate/fast-agent"
     },
-    "bytedance/trae-agent": {
-      "stars": 12229,
-      "url": "https://github.com/bytedance/trae-agent"
-    },
     "zauberzeug/nicegui": {
       "stars": 16368,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162196,
+      "stars": 162242,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
-      "stars": 644,
+      "stars": 643,
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18047,
+      "stars": 18083,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4437,
+      "stars": 4439,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },
@@ -1848,6 +1848,76 @@
       }
     },
     {
+      "number": 6291,
+      "title": "fix(knowledge): keep grid menus attached to document IDs",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6291",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6291",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6291",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6291.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6291.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6292,
+      "title": "fix(faq): keep import previews aligned with the selected file",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6292",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6292",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6292",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6292.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6292.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6293,
+      "title": "fix(client): use transfer timeout policy for file uploads",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6293",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6293",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6293",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6293.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6293.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6294,
+      "title": "fix(faq): decode legacy Chinese CSV files before import",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6294",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6294",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6294",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6294.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6294.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6296,
+      "title": "fix(chat): preserve complete source URLs in Markdown exports",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6296",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6296",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6296",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6296.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6296.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 3593,
       "title": "fix(sop): settle exhausted attempts before emitting step endings",
       "html_url": "https://github.com/agentscope-ai/agentscope/pull/3593",
@@ -2002,6 +2072,34 @@
       }
     },
     {
+      "number": 5119,
+      "title": "fix(admin): emit current retrieval references in streams",
+      "html_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5119",
+      "repository_url": "https://api.github.com/repos/alibaba/spring-ai-alibaba",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/spring-ai-alibaba/pulls/5119",
+        "html_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5119",
+        "diff_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5119.diff",
+        "patch_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5119.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 5120,
+      "title": "fix(admin): encode MQ message bodies as UTF-8",
+      "html_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5120",
+      "repository_url": "https://api.github.com/repos/alibaba/spring-ai-alibaba",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/spring-ai-alibaba/pulls/5120",
+        "html_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5120",
+        "diff_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5120.diff",
+        "patch_url": "https://github.com/alibaba/spring-ai-alibaba/pull/5120.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 7715,
       "title": "fix(skills): prevent data-analysis exports from overwriting inputs",
       "html_url": "https://github.com/bytedance/deer-flow/pull/7715",
@@ -2128,6 +2226,20 @@
       }
     },
     {
+      "number": 1294,
+      "title": "fix(runtime): retry interrupted HTTP response bodies",
+      "html_url": "https://github.com/bytedance/flowgram.ai/pull/1294",
+      "repository_url": "https://api.github.com/repos/bytedance/flowgram.ai",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/bytedance/flowgram.ai/pulls/1294",
+        "html_url": "https://github.com/bytedance/flowgram.ai/pull/1294",
+        "diff_url": "https://github.com/bytedance/flowgram.ai/pull/1294.diff",
+        "patch_url": "https://github.com/bytedance/flowgram.ai/pull/1294.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 562,
       "title": "fix(ckg): invalidate persisted snapshots when dirty file contents change",
       "html_url": "https://github.com/bytedance/trae-agent/pull/562",
@@ -2152,6 +2264,76 @@
         "html_url": "https://github.com/bytedance/trae-agent/pull/563",
         "diff_url": "https://github.com/bytedance/trae-agent/pull/563.diff",
         "patch_url": "https://github.com/bytedance/trae-agent/pull/563.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 606,
+      "title": "fix(json): validate encoding before overwriting files",
+      "html_url": "https://github.com/bytedance/trae-agent/pull/606",
+      "repository_url": "https://api.github.com/repos/bytedance/trae-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/bytedance/trae-agent/pulls/606",
+        "html_url": "https://github.com/bytedance/trae-agent/pull/606",
+        "diff_url": "https://github.com/bytedance/trae-agent/pull/606.diff",
+        "patch_url": "https://github.com/bytedance/trae-agent/pull/606.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 607,
+      "title": "fix(json): support current JSONPath array indices",
+      "html_url": "https://github.com/bytedance/trae-agent/pull/607",
+      "repository_url": "https://api.github.com/repos/bytedance/trae-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/bytedance/trae-agent/pulls/607",
+        "html_url": "https://github.com/bytedance/trae-agent/pull/607",
+        "diff_url": "https://github.com/bytedance/trae-agent/pull/607.diff",
+        "patch_url": "https://github.com/bytedance/trae-agent/pull/607.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 608,
+      "title": "fix(mcp): preserve parameter enum constraints",
+      "html_url": "https://github.com/bytedance/trae-agent/pull/608",
+      "repository_url": "https://api.github.com/repos/bytedance/trae-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/bytedance/trae-agent/pulls/608",
+        "html_url": "https://github.com/bytedance/trae-agent/pull/608",
+        "diff_url": "https://github.com/bytedance/trae-agent/pull/608.diff",
+        "patch_url": "https://github.com/bytedance/trae-agent/pull/608.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 609,
+      "title": "fix(tools): prefer exact names before normalized aliases",
+      "html_url": "https://github.com/bytedance/trae-agent/pull/609",
+      "repository_url": "https://api.github.com/repos/bytedance/trae-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/bytedance/trae-agent/pulls/609",
+        "html_url": "https://github.com/bytedance/trae-agent/pull/609",
+        "diff_url": "https://github.com/bytedance/trae-agent/pull/609.diff",
+        "patch_url": "https://github.com/bytedance/trae-agent/pull/609.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 610,
+      "title": "fix(mcp): omit optional OpenAI null placeholders",
+      "html_url": "https://github.com/bytedance/trae-agent/pull/610",
+      "repository_url": "https://api.github.com/repos/bytedance/trae-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/bytedance/trae-agent/pulls/610",
+        "html_url": "https://github.com/bytedance/trae-agent/pull/610",
+        "diff_url": "https://github.com/bytedance/trae-agent/pull/610.diff",
+        "patch_url": "https://github.com/bytedance/trae-agent/pull/610.patch",
         "merged_at": null
       }
     },

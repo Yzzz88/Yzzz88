@@ -156,6 +156,36 @@ def render(data):
             txt(40, footer + 38, "GitHub REST API · 每 5 分钟检查 · 变化时更新", 'class="muted"'),
             txt(960, footer + 38, now.strftime("%Y-%m-%d %H:%M") + " (UTC+8)", 'class="muted mono" text-anchor="end"'), "</svg>"]
     (assets / "contributions.svg").write_text("\n".join(svg), encoding="utf-8")
+    # Compact profile card, with values sourced from the current public GitHub data.
+    summary = svg_start(520, f"{len(merged)} 个 PR 已合并，近 30 天 +{recent}，WeKnora 贡献者排名第 3")
+    summary += [
+        '<rect x="20" y="16" width="960" height="276" rx="18" fill="#fff" stroke="#d0d7de"/>',
+        '<text x="52" y="55" class="eyebrow">⑂  MERGED PULL REQUESTS</text>',
+        '<text x="948" y="55" text-anchor="end" class="muted">github.com/Yzzz88</text>',
+        '<line x1="52" y1="72" x2="948" y2="72" stroke="#eaeef2"/>',
+        txt(52, 155, len(merged), 'font-size="62" font-weight="700"'),
+        txt(151, 148, "个 PR 已合并", 'font-size="21" font-weight="700"'),
+        txt(926, 111, "近 30 天", 'text-anchor="end" class="muted" font-size="13"'),
+        txt(926, 153, f"+{recent}", 'text-anchor="end" font-size="35" font-weight="700" fill="#7455c7"'),
+        '<line x1="54" y1="214" x2="946" y2="214" stroke="#ebe7f4" stroke-width="2"/>'
+    ]
+    for day, count in sorted(days.items()):
+        if first <= day <= now.date():
+            x = 54 + (day - first).days / 89 * 892
+            summary.append(f'<circle cx="{x:.1f}" cy="214" r="{min(7, 3 + count * 0.7):.1f}" fill="#7455c7"/>')
+    summary += [
+        txt(52, 251, "最近 90 天 · 合并时间线", 'class="muted" font-size="12"'),
+        txt(948, 251, f"截至 {now.strftime('%m-%d')}", 'text-anchor="end" class="muted" font-size="12"'),
+        '<rect x="20" y="316" width="960" height="184" rx="18" fill="#fff" stroke="#d0d7de"/>',
+        '<rect x="20" y="316" width="7" height="184" rx="3" fill="#7455c7"/>',
+        '<text x="54" y="355" class="eyebrow">WEKNORA CONTRIBUTION</text>',
+        '<text x="54" y="411" font-size="33" font-weight="700">WeKnora 贡献者排名</text>',
+        '<text x="926" y="424" text-anchor="end" font-size="68" font-weight="700" fill="#7455c7">#3</text>',
+        '<text x="54" y="451" class="muted" font-size="15">多个已合并 PR 覆盖 CLI、SDK 与产品功能，持续参与上游建设。</text>',
+        '<text x="54" y="479" font-size="14" font-weight="700" fill="#0969da">查看 WeKnora 已合并贡献 →</text>',
+        "</svg>"
+    ]
+    (assets / "pr-weknora-summary.svg").write_text("\n".join(summary), encoding="utf-8")
 
     mobile_footer = 370 + len(ordered) * 112
     mobile = svg_start(mobile_footer + 90, f"{len(merged)} 个 PR 已合并，{len(opened)} 个 PR 待合并，涉及 {len(repos)} 个上游仓库", width=320)
@@ -199,11 +229,13 @@ def render(data):
         "## 👋 关于我", "",
         "你好，我是 **Yzzz**，一名 **2029 届本科生**，目前正在寻找 **AI Agent 开发相关实习**。", "",
         "我关注 **Agent Memory、评测与自进化 Agent**：记忆如何可靠写入、召回和更新，失败如何通过 Trace / Eval 复现，反馈如何证明下一轮行动确实更好。我在个人项目和已合并的上游 PR 中实践记忆召回、离线评测与执行可靠性，也持续跟进 RSI 的研究进展。", "",
+        "## 📬 联系我", "",
+        "欢迎联系我，交流 AI Agent 开发相关的实习机会。", "",
+        "**微信：Scoot7th**", "",
         '<p align="center"><img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,git,github&amp;theme=dark&amp;perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Git, GitHub"></p>', "",
         "## 🔧 上游贡献 · 已合并", "",
+        '<p align="center"><img src="assets/pr-weknora-summary.svg" width="100%" alt="合并 PR 时间线与 WeKnora 贡献者排名"></p>', "",
         '<table width="100%"><tr><td width="50%" valign="top">🧠 <strong>记忆与知识检索</strong><br>实践知识召回、来源定位与迁移状态反馈。<br><a href="https://github.com/Tencent/WeKnora/pull/5760">WeKnora #5760</a> · <a href="https://github.com/Tencent/WeKnora/pull/5763">#5763</a> · <a href="https://github.com/agentscope-ai/agentscope/pull/4130">AgentScope #4130</a></td><td width="50%" valign="top">🛡️ <strong>文档处理与执行可靠性</strong><br>保留 Word 矢量图与 PPTX 文本索引，修复沙箱路径边界。<br><a href="https://github.com/Tencent/WeKnora/pull/5156">WeKnora #5156</a> · <a href="https://github.com/opensandbox-group/OpenSandbox/pull/2474">OpenSandbox #2474</a></td></tr></table>', "",
-        '<h3>WeKnora｜贡献者排名第 3</h3>', "",
-        "多个已合并 PR 覆盖 CLI、SDK 与产品功能，持续参与上游建设。", "",
         '<details><summary>查看更多 WeKnora 已合并贡献</summary>', "",
         "- [#5156](https://github.com/Tencent/WeKnora/pull/5156) — Word 文档回退解析时保留矢量图。",
         "- [#5760](https://github.com/Tencent/WeKnora/pull/5760) — 保留知识库迁移进度中的失败计数及源/目标信息。",

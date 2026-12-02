@@ -10,6 +10,12 @@
 
 我关注 **Agent Memory、评测与自进化 Agent**：记忆如何可靠写入、召回和更新，失败如何通过 Trace / Eval 复现，反馈如何证明下一轮行动确实更好。我在个人项目和已合并的上游 PR 中实践记忆召回、离线评测与执行可靠性，也持续跟进 RSI 的研究进展。
 
+## 📬 联系我
+
+欢迎猎头或 HR 联系我，交流 AI Agent 开发相关的实习机会。
+
+**微信：Scoot7th**
+
 <p align="center"><img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,git,github&amp;theme=dark&amp;perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Git, GitHub"></p>
 
 ## 🔧 上游贡献 · 已合并

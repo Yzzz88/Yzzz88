@@ -20,11 +20,9 @@
 
 ## 🔧 上游贡献 · 已合并
 
+<p align="center"><img src="assets/pr-weknora-summary.svg" width="100%" alt="合并 PR 时间线与 WeKnora 贡献者排名"></p>
+
 <table width="100%"><tr><td width="50%" valign="top">🧠 <strong>记忆与知识检索</strong><br>实践知识召回、来源定位与迁移状态反馈。<br><a href="https://github.com/Tencent/WeKnora/pull/5760">WeKnora #5760</a> · <a href="https://github.com/Tencent/WeKnora/pull/5763">#5763</a> · <a href="https://github.com/agentscope-ai/agentscope/pull/4130">AgentScope #4130</a></td><td width="50%" valign="top">🛡️ <strong>文档处理与执行可靠性</strong><br>保留 Word 矢量图与 PPTX 文本索引，修复沙箱路径边界。<br><a href="https://github.com/Tencent/WeKnora/pull/5156">WeKnora #5156</a> · <a href="https://github.com/opensandbox-group/OpenSandbox/pull/2474">OpenSandbox #2474</a></td></tr></table>
-
-<h3>WeKnora｜贡献者排名第 3</h3>
-
-多个已合并 PR 覆盖 CLI、SDK 与产品功能，持续参与上游建设。
 
 <details><summary>查看更多 WeKnora 已合并贡献</summary>
 

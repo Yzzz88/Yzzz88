@@ -25,19 +25,43 @@ def api(path, params=None):
         return json.load(response)
 
 
-def collect():
+def search_pulls(query):
     pulls = []
     for page in range(1, 11):
         result = api("search/issues", {
-            "q": f"is:pr is:public author:{USER}", "per_page": 100,
-            "page": page, "sort": "created", "order": "desc",
+            "q": query, "per_page": 100, "page": page,
+            "sort": "created", "order": "desc",
         })
-        if result.get("incomplete_results") or result["total_count"] > 1000:
+        if result.get("incomplete_results"):
             raise RuntimeError("GitHub returned incomplete search results; keep the previous snapshot.")
+        if result["total_count"] > 1000:
+            return None
         pulls.extend(result["items"])
         if len(pulls) >= result["total_count"]:
-            break
-    pulls = [p for p in pulls if p["repository_url"].split("/")[-2].lower() != USER.lower()]
+            return pulls
+    return pulls
+
+
+def collect():
+    query = f"is:pr is:public author:{USER}"
+    try:
+        pulls = search_pulls(query)
+    except RuntimeError:
+        pulls = None
+
+    if pulls is None:
+        # Search can omit results for broad author queries. Partition by creation year
+        # so each GitHub Search API query stays within its 1,000-result window.
+        pulls = []
+        for year in range(2010, datetime.now(timezone.utc).year + 1):
+            year_query = f"{query} created:{year}-01-01..{year}-12-31"
+            year_pulls = search_pulls(year_query)
+            if year_pulls is None:
+                raise RuntimeError(f"GitHub search exceeded 1,000 PRs in {year}; keep the previous snapshot.")
+            pulls.extend(year_pulls)
+
+    unique = {pull["id"]: pull for pull in pulls}
+    pulls = [p for p in unique.values() if p["repository_url"].split("/")[-2].lower() != USER.lower()]
     repos = {}
     for pull in pulls:
         repo = pull["repository_url"].split("/repos/")[1]

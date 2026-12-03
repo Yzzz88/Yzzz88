@@ -7,7 +7,7 @@ on:
       - 'scripts/generate_stats.py'
       - '.github/workflows/update-profile.yml'
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '2/5 * * * *'
   workflow_dispatch:
 
 permissions:

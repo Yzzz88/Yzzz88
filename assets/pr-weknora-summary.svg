@@ -1,29 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="66个已合并PR，近30天合并64个，WeKnora贡献者排名第3">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="70 个 PR 已合并，近 30 天 +67，WeKnora 贡献者排名第 3">
 <style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif;fill:#24292f}
-.muted{fill:#6e7781}.label{fill:#7455c7;font-size:13px;font-weight:700;letter-spacing:1.2px}
-</style>
-<rect width="1000" height="520" fill="#fff"/>
+text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #19191e; }
+.mono { font-family: Consolas, 'Liberation Mono', monospace; }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 2.3px; fill: #8061bb; }
+.muted { fill: #85838c; font-size: 13px; }
+.line { stroke: #eeedf2; stroke-width: 1; }
+</style><rect width="1000" height="520" rx="0" fill="#fff"/>
 <rect x="20" y="16" width="960" height="276" rx="18" fill="#fff" stroke="#d0d7de"/>
-<text x="52" y="55" class="label">⑂  MERGED PULL REQUESTS</text>
-<text x="948" y="55" text-anchor="end" class="muted" font-size="13">github.com/Yzzz88</text>
+<text x="52" y="55" class="eyebrow">⑂  MERGED PULL REQUESTS</text>
+<text x="948" y="55" text-anchor="end" class="muted">github.com/Yzzz88</text>
 <line x1="52" y1="72" x2="948" y2="72" stroke="#eaeef2"/>
-<text x="52" y="155" font-size="62" font-weight="700">66</text>
+<text x="52" y="155" font-size="62" font-weight="700">70</text>
 <text x="151" y="148" font-size="21" font-weight="700">个 PR 已合并</text>
 <text x="926" y="111" text-anchor="end" class="muted" font-size="13">近 30 天</text>
-<text x="926" y="153" text-anchor="end" font-size="35" font-weight="700" fill="#7455c7">+64</text>
+<text x="926" y="153" text-anchor="end" font-size="35" font-weight="700" fill="#7455c7">+67</text>
 <line x1="54" y1="214" x2="946" y2="214" stroke="#ebe7f4" stroke-width="2"/>
-<g fill="#ded9eb">
-<circle cx="54" cy="214" r="2.2"/><circle cx="85.85" cy="214" r="2.2"/><circle cx="117.7" cy="214" r="2.2"/><circle cx="149.55" cy="214" r="2.2"/><circle cx="181.4" cy="214" r="2.2"/><circle cx="213.25" cy="214" r="2.2"/><circle cx="245.10000000000002" cy="214" r="2.2"/><circle cx="276.95000000000005" cy="214" r="2.2"/><circle cx="308.8" cy="214" r="2.2"/><circle cx="340.65000000000003" cy="214" r="2.2"/><circle cx="372.5" cy="214" r="2.2"/><circle cx="404.35" cy="214" r="2.2"/><circle cx="436.20000000000005" cy="214" r="2.2"/><circle cx="468.05" cy="214" r="2.2"/><circle cx="499.90000000000003" cy="214" r="2.2"/><circle cx="531.75" cy="214" r="2.2"/><circle cx="563.6" cy="214" r="2.2"/><circle cx="595.45" cy="214" r="2.2"/><circle cx="627.3000000000001" cy="214" r="2.2"/><circle cx="659.15" cy="214" r="2.2"/><circle cx="691" cy="214" r="2.2"/><circle cx="722.85" cy="214" r="2.2"/><circle cx="754.7" cy="214" r="2.2"/><circle cx="786.5500000000001" cy="214" r="2.2"/><circle cx="818.4000000000001" cy="214" r="2.2"/><circle cx="850.25" cy="214" r="2.2"/><circle cx="882.1" cy="214" r="2.2"/><circle cx="913.95" cy="214" r="2.2"/><circle cx="945.8000000000001" cy="214" r="2.2"/>
-</g>
-<g fill="#7455c7">
-<circle cx="108" cy="214" r="4"/><circle cx="174" cy="214" r="5"/><circle cx="235" cy="214" r="4"/><circle cx="300" cy="214" r="6"/><circle cx="399" cy="214" r="4"/><circle cx="496" cy="214" r="5"/><circle cx="596" cy="214" r="4"/><circle cx="653" cy="214" r="5"/><circle cx="714" cy="214" r="4"/><circle cx="768" cy="214" r="4"/><circle cx="804" cy="214" r="5"/><circle cx="846" cy="214" r="4"/><circle cx="901" cy="214" r="6"/>
-</g>
+<circle cx="595.2" cy="214" r="3.7" fill="#7455c7"/>
+<circle cx="605.2" cy="214" r="3.7" fill="#7455c7"/>
+<circle cx="635.3" cy="214" r="3.7" fill="#7455c7"/>
+<circle cx="705.5" cy="214" r="4.4" fill="#7455c7"/>
+<circle cx="785.6" cy="214" r="3.7" fill="#7455c7"/>
+<circle cx="805.7" cy="214" r="4.4" fill="#7455c7"/>
+<circle cx="855.8" cy="214" r="3.7" fill="#7455c7"/>
+<circle cx="865.8" cy="214" r="7.0" fill="#7455c7"/>
+<circle cx="875.8" cy="214" r="7.0" fill="#7455c7"/>
+<circle cx="885.9" cy="214" r="5.1" fill="#7455c7"/>
+<circle cx="915.9" cy="214" r="4.4" fill="#7455c7"/>
+<circle cx="936.0" cy="214" r="5.1" fill="#7455c7"/>
+<circle cx="946.0" cy="214" r="3.7" fill="#7455c7"/>
 <text x="52" y="251" class="muted" font-size="12">最近 90 天 · 合并时间线</text>
-<text x="948" y="251" text-anchor="end" class="muted" font-size="12">更新时间以 GitHub 数据为准</text>
+<text x="948" y="251" text-anchor="end" class="muted" font-size="12">截至 12-03</text>
 <rect x="20" y="316" width="960" height="184" rx="18" fill="#fff" stroke="#d0d7de"/>
-<rect x="20" y="316" width="7" height="184" rx="3.5" fill="#7455c7"/>
-<text x="54" y="355" class="label">WEKNORA CONTRIBUTION</text>
+<rect x="20" y="316" width="7" height="184" rx="3" fill="#7455c7"/>
+<text x="54" y="355" class="eyebrow">WEKNORA CONTRIBUTION</text>
 <text x="54" y="411" font-size="33" font-weight="700">WeKnora 贡献者排名</text>
 <text x="926" y="424" text-anchor="end" font-size="68" font-weight="700" fill="#7455c7">#3</text>
 <text x="54" y="451" class="muted" font-size="15">多个已合并 PR 覆盖 CLI、SDK 与产品功能，持续参与上游建设。</text>

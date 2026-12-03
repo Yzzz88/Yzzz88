@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T14:03:35.248019+08:00",
+  "updated_at": "2026-12-03T14:43:57.863490+08:00",
   "repos": {
     "Tencent/WeKnora": {
-      "stars": 38713,
+      "stars": 38716,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/open-guardrail": {
@@ -30,39 +30,39 @@
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93649,
+      "stars": 93655,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10888,
+      "stars": 10890,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 18931,
+      "stars": 18936,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "Tencent/LoopForge": {
-      "stars": 6197,
+      "stars": 6201,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37090,
+      "stars": 37094,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95077,
+      "stars": 95081,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23823,
+      "stars": 23824,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86080,
+      "stars": 86082,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22499,
+      "stars": 22501,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -74,7 +74,7 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162326,
+      "stars": 162329,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,7 +82,7 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18121,
+      "stars": 18122,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -2140,13 +2140,13 @@
       "title": "fix(recovery): preserve UTF-8 command evidence across locales",
       "html_url": "https://github.com/alibaba/open-guardrail/pull/40",
       "repository_url": "https://api.github.com/repos/alibaba/open-guardrail",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/alibaba/open-guardrail/pulls/40",
         "html_url": "https://github.com/alibaba/open-guardrail/pull/40",
         "diff_url": "https://github.com/alibaba/open-guardrail/pull/40.diff",
         "patch_url": "https://github.com/alibaba/open-guardrail/pull/40.patch",
-        "merged_at": null
+        "merged_at": "2026-12-03T06:23:11Z"
       }
     },
     {

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T13:38:56.645001+08:00",
+  "updated_at": "2026-12-03T14:03:35.248019+08:00",
   "repos": {
     "Tencent/WeKnora": {
-      "stars": 38711,
+      "stars": 38713,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/open-guardrail": {
@@ -30,7 +30,7 @@
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93647,
+      "stars": 93649,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
@@ -38,7 +38,7 @@
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 18926,
+      "stars": 18931,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "Tencent/LoopForge": {
@@ -46,11 +46,11 @@
       "url": "https://github.com/Tencent/LoopForge"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37091,
+      "stars": 37090,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95078,
+      "stars": 95077,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
@@ -74,7 +74,7 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162321,
+      "stars": 162326,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -86,7 +86,7 @@
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4437,
+      "stars": 4438,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },
@@ -2048,6 +2048,20 @@
         "html_url": "https://github.com/Tencent/WeKnora/pull/6493",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/6493.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/6493.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6496,
+      "title": "fix(storage): test edited credentials before saving",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6496",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6496",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6496",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6496.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6496.patch",
         "merged_at": null
       }
     },

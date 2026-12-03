@@ -1,4 +1,5 @@
 name: Refresh public contribution stats
+# Schedule runs every five minutes; updater/workflow pushes also trigger an immediate refresh.
 
 on:
   push:

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T13:21:25.079515+08:00",
+  "updated_at": "2026-12-03T13:38:56.645001+08:00",
   "repos": {
     "Tencent/WeKnora": {
-      "stars": 38710,
+      "stars": 38711,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/open-guardrail": {
@@ -22,7 +22,7 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11210,
+      "stars": 11211,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
@@ -34,11 +34,11 @@
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10887,
+      "stars": 10888,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 18923,
+      "stars": 18926,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "Tencent/LoopForge": {
@@ -46,7 +46,7 @@
       "url": "https://github.com/Tencent/LoopForge"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37090,
+      "stars": 37091,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
@@ -2006,6 +2006,48 @@
         "html_url": "https://github.com/Tencent/WeKnora/pull/6490",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/6490.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/6490.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6491,
+      "title": "fix(feishu): admit only trusted automation senders",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6491",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6491",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6491",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6491.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6491.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6492,
+      "title": "fix(preview): isolate sibling-image directory lookup failures",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6492",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6492",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6492",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6492.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6492.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6493,
+      "title": "fix(docreader): retain srcset-only images in HTML imports",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6493",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6493",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6493",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6493.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6493.patch",
         "merged_at": null
       }
     },

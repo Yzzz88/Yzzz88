@@ -1,17 +1,21 @@
 {
-  "updated_at": "2026-12-04T14:45:10.734470+08:00",
+  "updated_at": "2026-12-04T23:23:55.882295+08:00",
   "repos": {
-    "Tencent/WeKnora": {
-      "stars": 38811,
-      "url": "https://github.com/Tencent/WeKnora"
+    "Tencent/LoopForge": {
+      "stars": 6324,
+      "url": "https://github.com/Tencent/LoopForge"
     },
-    "alibaba/open-guardrail": {
-      "stars": 91,
-      "url": "https://github.com/alibaba/open-guardrail"
+    "Tencent/WeKnora": {
+      "stars": 38852,
+      "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
       "stars": 237,
       "url": "https://github.com/alibaba/qz-browser-agent"
+    },
+    "alibaba/open-guardrail": {
+      "stars": 91,
+      "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
       "stars": 12229,
@@ -22,7 +26,7 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11220,
+      "stars": 11219,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
@@ -30,39 +34,35 @@
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93730,
+      "stars": 93770,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10918,
+      "stars": 10927,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19085,
+      "stars": 19136,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
-    "Tencent/LoopForge": {
-      "stars": 6288,
-      "url": "https://github.com/Tencent/LoopForge"
-    },
     "agentscope-ai/agentscope": {
-      "stars": 37156,
+      "stars": 37181,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95143,
+      "stars": 95167,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23837,
+      "stars": 23842,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86114,
+      "stars": 86129,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22527,
+      "stars": 22535,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -70,11 +70,11 @@
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16379,
+      "stars": 16381,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162396,
+      "stars": 162419,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,11 +82,11 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18149,
+      "stars": 18155,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4438,
+      "stars": 4439,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },
@@ -620,6 +620,76 @@
         "html_url": "https://github.com/Tencent/LoopForge/pull/1248",
         "diff_url": "https://github.com/Tencent/LoopForge/pull/1248.diff",
         "patch_url": "https://github.com/Tencent/LoopForge/pull/1248.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1828,
+      "title": "fix(web): preserve code examples in SkillHub package links",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1828",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1828",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1828",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1828.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1828.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1829,
+      "title": "fix(web): preserve query parameters in Markdown links",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1829",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1829",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1829",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1829.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1829.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1830,
+      "title": "fix(web): match Markdown closing fences to their opener",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1830",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1830",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1830",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1830.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1830.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1831,
+      "title": "fix(web): keep quoted strings intact during syntax highlighting",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1831",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1831",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1831",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1831.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1831.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1832,
+      "title": "fix(web): retain escaped pipes inside Markdown table cells",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1832",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1832",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1832",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1832.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1832.patch",
         "merged_at": null
       }
     },
@@ -2066,6 +2136,76 @@
       }
     },
     {
+      "number": 6572,
+      "title": "fix(storage): preserve saved config when opening the editor",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6572",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6572",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6572",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6572.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6572.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6573,
+      "title": "fix(docreader): retain scientific subscripts and superscripts",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6573",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6573",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6573",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6573.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6573.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6574,
+      "title": "fix(yuque): surface group discovery failures",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6574",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6574",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6574",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6574.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6574.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6575,
+      "title": "fix(docreader): retain HTML checklist completion state",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6575",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6575",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6575",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6575.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6575.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6576,
+      "title": "fix(rss): preserve commas within feed addresses",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6576",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6576",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6576",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6576.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6576.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 3593,
       "title": "fix(sop): settle exhausted attempts before emitting step endings",
       "html_url": "https://github.com/agentscope-ai/agentscope/pull/3593",
@@ -2168,13 +2308,13 @@
       "title": "feat(integrations): add business action reference gates",
       "html_url": "https://github.com/alibaba/open-guardrail/pull/42",
       "repository_url": "https://api.github.com/repos/alibaba/open-guardrail",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/alibaba/open-guardrail/pulls/42",
         "html_url": "https://github.com/alibaba/open-guardrail/pull/42",
         "diff_url": "https://github.com/alibaba/open-guardrail/pull/42.diff",
         "patch_url": "https://github.com/alibaba/open-guardrail/pull/42.patch",
-        "merged_at": null
+        "merged_at": "2026-12-04T12:37:37Z"
       }
     },
     {
@@ -2202,6 +2342,48 @@
         "html_url": "https://github.com/alibaba/qz-browser-agent/pull/24",
         "diff_url": "https://github.com/alibaba/qz-browser-agent/pull/24.diff",
         "patch_url": "https://github.com/alibaba/qz-browser-agent/pull/24.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 25,
+      "title": "fix(documents): recognize CR-only CSV record separators",
+      "html_url": "https://github.com/alibaba/qz-browser-agent/pull/25",
+      "repository_url": "https://api.github.com/repos/alibaba/qz-browser-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/qz-browser-agent/pulls/25",
+        "html_url": "https://github.com/alibaba/qz-browser-agent/pull/25",
+        "diff_url": "https://github.com/alibaba/qz-browser-agent/pull/25.diff",
+        "patch_url": "https://github.com/alibaba/qz-browser-agent/pull/25.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 26,
+      "title": "fix(documents): retain XLSX columns with omitted headers",
+      "html_url": "https://github.com/alibaba/qz-browser-agent/pull/26",
+      "repository_url": "https://api.github.com/repos/alibaba/qz-browser-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/qz-browser-agent/pulls/26",
+        "html_url": "https://github.com/alibaba/qz-browser-agent/pull/26",
+        "diff_url": "https://github.com/alibaba/qz-browser-agent/pull/26.diff",
+        "patch_url": "https://github.com/alibaba/qz-browser-agent/pull/26.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 27,
+      "title": "fix(documents): decode escaped text in HTML imports",
+      "html_url": "https://github.com/alibaba/qz-browser-agent/pull/27",
+      "repository_url": "https://api.github.com/repos/alibaba/qz-browser-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/qz-browser-agent/pulls/27",
+        "html_url": "https://github.com/alibaba/qz-browser-agent/pull/27",
+        "diff_url": "https://github.com/alibaba/qz-browser-agent/pull/27.diff",
+        "patch_url": "https://github.com/alibaba/qz-browser-agent/pull/27.patch",
         "merged_at": null
       }
     },

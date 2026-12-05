@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-05T11:49:00.295990+08:00",
+  "updated_at": "2026-12-05T20:40:12.093259+08:00",
   "repos": {
-    "Tencent/LoopForge": {
-      "stars": 6342,
-      "url": "https://github.com/Tencent/LoopForge"
-    },
     "Tencent/WeKnora": {
-      "stars": 38870,
+      "stars": 38899,
       "url": "https://github.com/Tencent/WeKnora"
+    },
+    "Tencent/LoopForge": {
+      "stars": 6360,
+      "url": "https://github.com/Tencent/LoopForge"
     },
     "alibaba/qz-browser-agent": {
       "stars": 238,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "alibaba/open-guardrail": {
-      "stars": 146,
+      "stars": 147,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
-      "stars": 12229,
+      "stars": 12231,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
@@ -26,43 +26,43 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11219,
+      "stars": 11221,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17307,
+      "stars": 17308,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93803,
+      "stars": 93824,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10929,
+      "stars": 10935,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19212,
+      "stars": 19273,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37192,
+      "stars": 37210,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95175,
+      "stars": 95185,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23840,
+      "stars": 23846,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86136,
+      "stars": 86155,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22545,
+      "stars": 22555,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -74,7 +74,7 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162433,
+      "stars": 162454,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,11 +82,11 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18164,
+      "stars": 18171,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4440,
+      "stars": 4441,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },
@@ -2206,6 +2206,76 @@
       }
     },
     {
+      "number": 6604,
+      "title": "feat(datasource): add read-only WeCom Drive file sync",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6604",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6604",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6604",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6604.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6604.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6644,
+      "title": "feat(embed): reclaim generated files from deleted sessions",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6644",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6644",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6644",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6644.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6644.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6645,
+      "title": "feat(auth): restrict knowledge-base reads within a workspace",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6645",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6645",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6645",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6645.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6645.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6646,
+      "title": "feat(agents): add administrator-managed usage allowlists",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6646",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6646",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6646",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6646.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6646.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6647,
+      "title": "feat(knowledge): retain manual document source revisions",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6647",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6647",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6647",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6647.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6647.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 3593,
       "title": "fix(sop): settle exhausted attempts before emitting step endings",
       "html_url": "https://github.com/agentscope-ai/agentscope/pull/3593",
@@ -2504,13 +2574,13 @@
       "title": "fix(skills): prevent data-analysis exports from overwriting inputs",
       "html_url": "https://github.com/bytedance/deer-flow/pull/7715",
       "repository_url": "https://api.github.com/repos/bytedance/deer-flow",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/bytedance/deer-flow/pulls/7715",
         "html_url": "https://github.com/bytedance/deer-flow/pull/7715",
         "diff_url": "https://github.com/bytedance/deer-flow/pull/7715.diff",
         "patch_url": "https://github.com/bytedance/deer-flow/pull/7715.patch",
-        "merged_at": null
+        "merged_at": "2026-12-05T11:56:14Z"
       }
     },
     {

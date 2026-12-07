@@ -2,11 +2,11 @@
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Nunito&amp;weight=600&amp;size=22&amp;duration=3600&amp;pause=1400&amp;color=3B91C8&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=52&amp;lines=Building+reliable+AI+Agents+with+Memory%2C+Eval+and+Trace." alt="Building reliable AI Agents with Memory, Eval and Trace."></p>
 
-<p align="center"><img src="https://img.shields.io/badge/Focus-AI%20Agent-0f766e?style=for-the-badge"><img src="https://img.shields.io/badge/Focus-Agent%20Memory%20%26%20Eval-7c3aed?style=for-the-badge"></p>
+<p align="center"><img src="https://img.shields.io/badge/Class%20of-2029-2563eb?style=for-the-badge"><img src="https://img.shields.io/badge/Focus-AI%20Agent-0f766e?style=for-the-badge"><img src="https://img.shields.io/badge/Focus-Agent%20Memory%20%26%20Eval-7c3aed?style=for-the-badge"></p>
 
 ## 👋 关于我
 
-你好，我是 **Yzzz**，目前正在寻找 **AI Agent 开发相关实习**。
+你好，我是 **Yzzz**，一名 **2029 届本科生**，目前正在寻找 **AI Agent 开发相关实习**。
 
 我关注 **Agent Memory、评测与自进化 Agent**：记忆如何可靠写入、召回和更新，失败如何通过 Trace / Eval 复现，反馈如何证明下一轮行动确实更好。我在个人项目和已合并的上游 PR 中实践记忆召回、离线评测与执行可靠性，也持续跟进 RSI 的研究进展。
 

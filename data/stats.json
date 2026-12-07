@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T16:20:17.351230+08:00",
+  "updated_at": "2026-12-08T05:58:31.040398+08:00",
   "repos": {
     "Tencent/WeKnora": {
-      "stars": 39019,
+      "stars": 39058,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "Tencent/LoopForge": {
-      "stars": 6442,
+      "stars": 6475,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "alibaba/qz-browser-agent": {
@@ -22,11 +22,11 @@
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8637,
+      "stars": 8638,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11225,
+      "stars": 11226,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
@@ -34,47 +34,47 @@
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93898,
+      "stars": 93951,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10959,
+      "stars": 10971,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19519,
+      "stars": 19570,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37271,
+      "stars": 37285,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95259,
+      "stars": 95279,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23885,
+      "stars": 23895,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86205,
+      "stars": 86230,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22581,
+      "stars": 22589,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3985,
+      "stars": 3984,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16384,
+      "stars": 16386,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162554,
+      "stars": 162595,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,7 +82,7 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18212,
+      "stars": 18224,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -2221,7 +2221,7 @@
     },
     {
       "number": 6644,
-      "title": "feat(embed): reclaim generated files from deleted sessions",
+      "title": "feat(embed): reclaim unreferenced files after session deletion",
       "html_url": "https://github.com/Tencent/WeKnora/pull/6644",
       "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
       "state": "open",

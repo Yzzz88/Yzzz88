@@ -79,7 +79,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="562" class="mono" font-size="16" font-weight="600">alibaba/open-guardrail</text>
 <text x="688" y="562" font-size="17" font-weight="600" text-anchor="end">3</text>
 <text x="806" y="562" font-size="17" text-anchor="end" style="fill:#8061bb">0</text>
-<text x="960" y="562" class="muted mono" text-anchor="end">☆ 147</text>
+<text x="960" y="562" class="muted mono" text-anchor="end">☆ 148</text>
 <path d="M40 589H960" class="line"/>
 <rect x="40" y="612" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="629" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">S</text>
@@ -93,7 +93,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="696" class="mono" font-size="16" font-weight="600">Tencent/BrowserSkill</text>
 <text x="688" y="696" font-size="17" font-weight="600" text-anchor="end">2</text>
 <text x="806" y="696" font-size="17" text-anchor="end" style="fill:#8061bb">0</text>
-<text x="960" y="696" class="muted mono" text-anchor="end">☆ 10.9k</text>
+<text x="960" y="696" class="muted mono" text-anchor="end">☆ 11.0k</text>
 <path d="M40 723H960" class="line"/>
 <rect x="40" y="746" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="763" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">D</text>
@@ -212,8 +212,8 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1835" class="mono" font-size="16" font-weight="600">langgenius/dify-official-plugins</text>
 <text x="688" y="1835" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1835" font-size="17" text-anchor="end" style="fill:#8061bb">0</text>
-<text x="960" y="1835" class="muted mono" text-anchor="end">☆ 643</text>
+<text x="960" y="1835" class="muted mono" text-anchor="end">☆ 642</text>
 <path d="M40 1862H960" class="line"/>
 <text x="40" y="1900" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
-<text x="960" y="1900" class="muted mono" text-anchor="end">2026-12-07 02:16 (UTC+8)</text>
+<text x="960" y="1900" class="muted mono" text-anchor="end">2026-12-07 08:16 (UTC+8)</text>
 </svg>

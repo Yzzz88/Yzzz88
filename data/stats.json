@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-08T05:58:31.040398+08:00",
+  "updated_at": "2026-12-08T15:25:04.839906+08:00",
   "repos": {
-    "Tencent/WeKnora": {
-      "stars": 39058,
-      "url": "https://github.com/Tencent/WeKnora"
-    },
     "Tencent/LoopForge": {
-      "stars": 6475,
+      "stars": 6504,
       "url": "https://github.com/Tencent/LoopForge"
+    },
+    "Tencent/WeKnora": {
+      "stars": 39095,
+      "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
       "stars": 239,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "alibaba/open-guardrail": {
-      "stars": 150,
+      "stars": 153,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
-      "stars": 12233,
+      "stars": 12230,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8638,
+      "stars": 8640,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11226,
+      "stars": 11227,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
@@ -34,55 +34,55 @@
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93951,
+      "stars": 93972,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10971,
+      "stars": 10980,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19570,
+      "stars": 19610,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37285,
+      "stars": 37294,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95279,
+      "stars": 95293,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23895,
+      "stars": 23898,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86230,
+      "stars": 86249,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22589,
+      "stars": 22596,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3984,
+      "stars": 3985,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16386,
+      "stars": 16387,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162595,
+      "stars": 162615,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
-      "stars": 642,
+      "stars": 643,
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18224,
+      "stars": 18238,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -690,6 +690,76 @@
         "html_url": "https://github.com/Tencent/LoopForge/pull/1832",
         "diff_url": "https://github.com/Tencent/LoopForge/pull/1832.diff",
         "patch_url": "https://github.com/Tencent/LoopForge/pull/1832.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1934,
+      "title": "fix(editor): indent selected script lines without replacing them",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1934",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1934",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1934",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1934.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1934.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1935,
+      "title": "fix(assets): warn before reloading unsaved asset edits",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1935",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1935",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1935",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1935.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1935.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1936,
+      "title": "fix(editor): keep role drafts open when dismissing nested scripts",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1936",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1936",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1936",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1936.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1936.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1937,
+      "title": "fix(mcp): preserve imported stdio argument boundaries",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1937",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1937",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1937",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1937.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1937.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1938,
+      "title": "fix(mcp): retain zero timeouts when editing server definitions",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/1938",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/1938",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/1938",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/1938.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/1938.patch",
         "merged_at": null
       }
     },

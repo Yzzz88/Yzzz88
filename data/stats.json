@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-08T15:25:04.839906+08:00",
+  "updated_at": "2026-12-09T03:39:26.369580+08:00",
   "repos": {
-    "Tencent/LoopForge": {
-      "stars": 6504,
-      "url": "https://github.com/Tencent/LoopForge"
-    },
     "Tencent/WeKnora": {
-      "stars": 39095,
+      "stars": 39126,
       "url": "https://github.com/Tencent/WeKnora"
+    },
+    "Tencent/LoopForge": {
+      "stars": 6520,
+      "url": "https://github.com/Tencent/LoopForge"
     },
     "alibaba/qz-browser-agent": {
       "stars": 239,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "alibaba/open-guardrail": {
-      "stars": 153,
+      "stars": 155,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
-      "stars": 12230,
+      "stars": 12233,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8640,
+      "stars": 8641,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
@@ -30,51 +30,51 @@
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17312,
+      "stars": 17313,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 93972,
+      "stars": 94019,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 10980,
+      "stars": 10996,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19610,
+      "stars": 19646,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37294,
+      "stars": 37318,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95293,
+      "stars": 95319,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23898,
+      "stars": 23909,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86249,
+      "stars": 86264,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22596,
+      "stars": 22598,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3985,
+      "stars": 3986,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16387,
+      "stars": 16396,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162615,
+      "stars": 162657,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,7 +82,7 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18238,
+      "stars": 18253,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -2342,6 +2342,48 @@
         "html_url": "https://github.com/Tencent/WeKnora/pull/6647",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/6647.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/6647.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6793,
+      "title": "fix(frontend): restore focus after fallback clipboard copy",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6793",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6793",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6793",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6793.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6793.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6794,
+      "title": "fix(docreader): keep CSV field markup literal",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6794",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6794",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6794",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6794.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6794.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6795,
+      "title": "fix(docreader): preserve backslashes before HTML table pipes",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6795",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6795",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6795",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6795.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6795.patch",
         "merged_at": null
       }
     },

@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-09T12:18:57.309369+08:00",
+  "updated_at": "2026-12-10T02:00:13.860791+08:00",
   "repos": {
     "Tencent/WeKnora": {
-      "stars": 39152,
+      "stars": 39199,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "Tencent/LoopForge": {
-      "stars": 6536,
+      "stars": 6570,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "alibaba/qz-browser-agent": {
-      "stars": 240,
+      "stars": 241,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "alibaba/open-guardrail": {
-      "stars": 155,
+      "stars": 157,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
-      "stars": 12236,
+      "stars": 12240,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
@@ -26,43 +26,43 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11228,
+      "stars": 11235,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17317,
+      "stars": 17323,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94051,
+      "stars": 94088,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11002,
+      "stars": 11013,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19678,
+      "stars": 19738,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37332,
+      "stars": 37369,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95340,
+      "stars": 95368,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23920,
+      "stars": 23931,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86286,
+      "stars": 86309,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22602,
+      "stars": 22604,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -70,19 +70,19 @@
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16397,
+      "stars": 16398,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162695,
+      "stars": 162734,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
-      "stars": 643,
+      "stars": 644,
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18264,
+      "stars": 18287,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -2384,6 +2384,48 @@
         "html_url": "https://github.com/Tencent/WeKnora/pull/6795",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/6795.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/6795.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6826,
+      "title": "fix(client): retain knowledge base storage bindings",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6826",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6826",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6826",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6826.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6826.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6827,
+      "title": "fix(client): retain pending memory replacement identity",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6827",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6827",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6827",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6827.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6827.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 6828,
+      "title": "fix(client): retain MCP tool approval and risk hints",
+      "html_url": "https://github.com/Tencent/WeKnora/pull/6828",
+      "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6828",
+        "html_url": "https://github.com/Tencent/WeKnora/pull/6828",
+        "diff_url": "https://github.com/Tencent/WeKnora/pull/6828.diff",
+        "patch_url": "https://github.com/Tencent/WeKnora/pull/6828.patch",
         "merged_at": null
       }
     },

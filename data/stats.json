@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-11T08:27:40.948896+08:00",
+  "updated_at": "2026-12-11T23:32:55.788331+08:00",
   "repos": {
-    "Tencent/WeKnora": {
-      "stars": 39278,
-      "url": "https://github.com/Tencent/WeKnora"
-    },
     "Tencent/LoopForge": {
-      "stars": 6612,
+      "stars": 6661,
       "url": "https://github.com/Tencent/LoopForge"
+    },
+    "Tencent/WeKnora": {
+      "stars": 39358,
+      "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
       "stars": 242,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "alibaba/open-guardrail": {
-      "stars": 163,
+      "stars": 164,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
@@ -22,59 +22,59 @@
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8647,
+      "stars": 8646,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11238,
+      "stars": 11243,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17328,
+      "stars": 17329,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94161,
+      "stars": 94198,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11036,
+      "stars": 11050,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19878,
+      "stars": 19939,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37405,
+      "stars": 37444,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95422,
+      "stars": 95451,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23942,
+      "stars": 23946,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86349,
+      "stars": 86374,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22620,
+      "stars": 22626,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3987,
+      "stars": 3991,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16400,
+      "stars": 16403,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162796,
+      "stars": 162854,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,11 +82,11 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18333,
+      "stars": 18378,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4443,
+      "stars": 4440,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },
@@ -760,6 +760,76 @@
         "html_url": "https://github.com/Tencent/LoopForge/pull/1938",
         "diff_url": "https://github.com/Tencent/LoopForge/pull/1938.diff",
         "patch_url": "https://github.com/Tencent/LoopForge/pull/1938.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 2069,
+      "title": "fix(runtime): preserve distinct Unicode skill identities",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/2069",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/2069",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/2069",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/2069.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/2069.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 2070,
+      "title": "fix(web): resolve local skill preview links against the source file",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/2070",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/2070",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/2070",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/2070.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/2070.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 2071,
+      "title": "fix(web): refresh requirement details from the server response",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/2071",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/2071",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/2071",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/2071.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/2071.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 2072,
+      "title": "fix(mcp): preserve multiline environment values in the editor",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/2072",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/2072",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/2072",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/2072.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/2072.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 2073,
+      "title": "fix(httpapi): keep nested ZIP resources in skill folder uploads",
+      "html_url": "https://github.com/Tencent/LoopForge/pull/2073",
+      "repository_url": "https://api.github.com/repos/Tencent/LoopForge",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/LoopForge/pulls/2073",
+        "html_url": "https://github.com/Tencent/LoopForge/pull/2073",
+        "diff_url": "https://github.com/Tencent/LoopForge/pull/2073.diff",
+        "patch_url": "https://github.com/Tencent/LoopForge/pull/2073.patch",
         "merged_at": null
       }
     },

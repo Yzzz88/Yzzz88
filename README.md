@@ -51,7 +51,7 @@
 
 ## 📊 公开贡献统计
 
-已合并 73 个 PR · 待合并 135 个 PR · 涉及 22 个上游仓库
+已合并 73 个 PR · 待合并 140 个 PR · 涉及 22 个上游仓库
 
 [查看全部公开 PR](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3AYzzz88+-user%3AYzzz88)
 

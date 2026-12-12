@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11T23:32:55.788331+08:00",
+  "updated_at": "2026-12-12T15:49:29.731410+08:00",
   "repos": {
     "Tencent/LoopForge": {
-      "stars": 6661,
+      "stars": 6643,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39358,
+      "stars": 39380,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -18,11 +18,11 @@
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
-      "stars": 12243,
+      "stars": 12242,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8646,
+      "stars": 8647,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
@@ -30,43 +30,43 @@
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17329,
+      "stars": 17330,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94198,
+      "stars": 94231,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11050,
+      "stars": 11057,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 19939,
+      "stars": 19965,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37444,
+      "stars": 37466,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95451,
+      "stars": 95463,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23946,
+      "stars": 23950,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86374,
+      "stars": 86381,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22626,
+      "stars": 22627,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3991,
+      "stars": 3992,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
@@ -74,7 +74,7 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162854,
+      "stars": 162880,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,11 +82,11 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18378,
+      "stars": 18387,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4440,
+      "stars": 4444,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },

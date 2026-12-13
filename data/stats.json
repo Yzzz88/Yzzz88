@@ -1,12 +1,24 @@
 {
-  "updated_at": "2026-12-13T07:24:52.213436+08:00",
+  "updated_at": "2026-12-13T18:06:20.651693+08:00",
   "repos": {
+    "Tencent/TraceMetis": {
+      "stars": 65,
+      "url": "https://github.com/Tencent/TraceMetis"
+    },
+    "TencentCloud/octop-gateway": {
+      "stars": 111,
+      "url": "https://github.com/TencentCloud/octop-gateway"
+    },
+    "TencentCloud/octop-memory": {
+      "stars": 177,
+      "url": "https://github.com/TencentCloud/octop-memory"
+    },
     "Tencent/LoopForge": {
-      "stars": 6660,
+      "stars": 6670,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39398,
+      "stars": 39414,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -18,63 +30,63 @@
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
-      "stars": 12244,
+      "stars": 12245,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8649,
+      "stars": 8651,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11244,
+      "stars": 11245,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17330,
+      "stars": 17331,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94285,
+      "stars": 94327,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11060,
+      "stars": 11066,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20004,
+      "stars": 20024,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37488,
+      "stars": 37497,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95480,
+      "stars": 95489,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23959,
+      "stars": 23964,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86396,
+      "stars": 86405,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22630,
+      "stars": 22641,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3993,
+      "stars": 3994,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16404,
+      "stars": 16405,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162921,
+      "stars": 162954,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -82,7 +94,7 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18392,
+      "stars": 18396,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -830,6 +842,20 @@
         "html_url": "https://github.com/Tencent/LoopForge/pull/2073",
         "diff_url": "https://github.com/Tencent/LoopForge/pull/2073.diff",
         "patch_url": "https://github.com/Tencent/LoopForge/pull/2073.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 17,
+      "title": "Fix Windows workspace paths in document reconstruction",
+      "html_url": "https://github.com/Tencent/TraceMetis/pull/17",
+      "repository_url": "https://api.github.com/repos/Tencent/TraceMetis",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/TraceMetis/pulls/17",
+        "html_url": "https://github.com/Tencent/TraceMetis/pull/17",
+        "diff_url": "https://github.com/Tencent/TraceMetis/pull/17.diff",
+        "patch_url": "https://github.com/Tencent/TraceMetis/pull/17.patch",
         "merged_at": null
       }
     },
@@ -2496,6 +2522,34 @@
         "html_url": "https://github.com/Tencent/WeKnora/pull/6828",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/6828.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/6828.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 87,
+      "title": "fix: preserve outer Markdown fences across message chunks",
+      "html_url": "https://github.com/TencentCloud/octop-gateway/pull/87",
+      "repository_url": "https://api.github.com/repos/TencentCloud/octop-gateway",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/TencentCloud/octop-gateway/pulls/87",
+        "html_url": "https://github.com/TencentCloud/octop-gateway/pull/87",
+        "diff_url": "https://github.com/TencentCloud/octop-gateway/pull/87.diff",
+        "patch_url": "https://github.com/TencentCloud/octop-gateway/pull/87.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 122,
+      "title": "fix(recall): isolate cached results by effective token budget",
+      "html_url": "https://github.com/TencentCloud/octop-memory/pull/122",
+      "repository_url": "https://api.github.com/repos/TencentCloud/octop-memory",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/TencentCloud/octop-memory/pulls/122",
+        "html_url": "https://github.com/TencentCloud/octop-memory/pull/122",
+        "diff_url": "https://github.com/TencentCloud/octop-memory/pull/122.diff",
+        "patch_url": "https://github.com/TencentCloud/octop-memory/pull/122.patch",
         "merged_at": null
       }
     },

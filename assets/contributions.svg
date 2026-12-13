@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1934" viewBox="0 0 1000 1934" role="img" aria-label="73 个 PR 已合并，140 个 PR 待合并，涉及 22 个上游仓库">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="2135" viewBox="0 0 1000 2135" role="img" aria-label="73 个 PR 已合并，143 个 PR 待合并，涉及 25 个上游仓库">
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; fill: #19191e; }
 .mono { font-family: Consolas, 'Liberation Mono', monospace; }
 .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 2.3px; fill: #8061bb; }
 .muted { fill: #85838c; font-size: 13px; }
 .line { stroke: #eeedf2; stroke-width: 1; }
-</style><rect width="1000" height="1934" rx="0" fill="#fff"/>
+</style><rect width="1000" height="2135" rx="0" fill="#fff"/>
 <text x="40" y="34" class="eyebrow">■ MERGED PULL REQUESTS</text>
 <text x="960" y="34" class="muted mono" text-anchor="end">github.com/Yzzz88</text>
 <path d="M40 56H960" class="line"/>
 <text x="40" y="148" font-size="76" font-weight="700" letter-spacing="-3">73</text>
 <text x="145" y="142" font-size="23" font-weight="600">个 PR 已合并</text>
 <text x="40" y="182" class="muted">近 30 天 +68 · 投向他人的公开仓库</text>
-<text x="694" y="135" font-size="33" font-weight="600">140</text>
+<text x="694" y="135" font-size="33" font-weight="600">143</text>
 <text x="694" y="164" class="muted">待合并 PR</text>
-<text x="865" y="135" font-size="33" font-weight="600">22</text>
+<text x="865" y="135" font-size="33" font-weight="600">25</text>
 <text x="865" y="164" class="muted">上游仓库</text>
 <text x="40" y="224" class="muted">最近 90 天 · 合并时间线</text>
 <path d="M46 293H954" class="line"/>
@@ -142,7 +142,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1165" class="mono" font-size="16" font-weight="600">bytedance/flowgram.ai</text>
 <text x="688" y="1165" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1165" font-size="17" text-anchor="end" style="fill:#8061bb">7</text>
-<text x="960" y="1165" class="muted mono" text-anchor="end">☆ 8.6k</text>
+<text x="960" y="1165" class="muted mono" text-anchor="end">☆ 8.7k</text>
 <path d="M40 1192H960" class="line"/>
 <rect x="40" y="1215" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="1232" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">Q</text>
@@ -170,7 +170,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1433" class="mono" font-size="16" font-weight="600">langgenius/dify</text>
 <text x="688" y="1433" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1433" font-size="17" text-anchor="end" style="fill:#8061bb">1</text>
-<text x="960" y="1433" class="muted mono" text-anchor="end">☆ 162.9k</text>
+<text x="960" y="1433" class="muted mono" text-anchor="end">☆ 163.0k</text>
 <path d="M40 1460H960" class="line"/>
 <rect x="40" y="1483" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="1500" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">R</text>
@@ -208,12 +208,33 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="960" y="1768" class="muted mono" text-anchor="end">☆ 4.0k</text>
 <path d="M40 1795H960" class="line"/>
 <rect x="40" y="1818" width="24" height="24" rx="5" fill="#f2eef9"/>
-<text x="52" y="1835" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">D</text>
-<text x="80" y="1835" class="mono" font-size="16" font-weight="600">langgenius/dify-official-plugins</text>
+<text x="52" y="1835" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">O</text>
+<text x="80" y="1835" class="mono" font-size="16" font-weight="600">TencentCloud/octop-memory</text>
 <text x="688" y="1835" font-size="17" font-weight="600" text-anchor="end">0</text>
-<text x="806" y="1835" font-size="17" text-anchor="end" style="fill:#8061bb">0</text>
-<text x="960" y="1835" class="muted mono" text-anchor="end">☆ 644</text>
+<text x="806" y="1835" font-size="17" text-anchor="end" style="fill:#8061bb">1</text>
+<text x="960" y="1835" class="muted mono" text-anchor="end">☆ 177</text>
 <path d="M40 1862H960" class="line"/>
-<text x="40" y="1900" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
-<text x="960" y="1900" class="muted mono" text-anchor="end">2026-12-13 07:24 (UTC+8)</text>
+<rect x="40" y="1885" width="24" height="24" rx="5" fill="#f2eef9"/>
+<text x="52" y="1902" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">O</text>
+<text x="80" y="1902" class="mono" font-size="16" font-weight="600">TencentCloud/octop-gateway</text>
+<text x="688" y="1902" font-size="17" font-weight="600" text-anchor="end">0</text>
+<text x="806" y="1902" font-size="17" text-anchor="end" style="fill:#8061bb">1</text>
+<text x="960" y="1902" class="muted mono" text-anchor="end">☆ 111</text>
+<path d="M40 1929H960" class="line"/>
+<rect x="40" y="1952" width="24" height="24" rx="5" fill="#f2eef9"/>
+<text x="52" y="1969" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">T</text>
+<text x="80" y="1969" class="mono" font-size="16" font-weight="600">Tencent/TraceMetis</text>
+<text x="688" y="1969" font-size="17" font-weight="600" text-anchor="end">0</text>
+<text x="806" y="1969" font-size="17" text-anchor="end" style="fill:#8061bb">1</text>
+<text x="960" y="1969" class="muted mono" text-anchor="end">☆ 65</text>
+<path d="M40 1996H960" class="line"/>
+<rect x="40" y="2019" width="24" height="24" rx="5" fill="#f2eef9"/>
+<text x="52" y="2036" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">D</text>
+<text x="80" y="2036" class="mono" font-size="16" font-weight="600">langgenius/dify-official-plugins</text>
+<text x="688" y="2036" font-size="17" font-weight="600" text-anchor="end">0</text>
+<text x="806" y="2036" font-size="17" text-anchor="end" style="fill:#8061bb">0</text>
+<text x="960" y="2036" class="muted mono" text-anchor="end">☆ 644</text>
+<path d="M40 2063H960" class="line"/>
+<text x="40" y="2101" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
+<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-13 18:06 (UTC+8)</text>
 </svg>

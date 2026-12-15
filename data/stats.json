@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T09:48:09.098942+08:00",
+  "updated_at": "2026-12-15T14:50:33.141836+08:00",
   "repos": {
     "Tencent/TraceMetis": {
-      "stars": 66,
+      "stars": 72,
       "url": "https://github.com/Tencent/TraceMetis"
     },
     "TencentCloud/octop-gateway": {
@@ -10,15 +10,15 @@
       "url": "https://github.com/TencentCloud/octop-gateway"
     },
     "TencentCloud/octop-memory": {
-      "stars": 177,
+      "stars": 179,
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6686,
+      "stars": 6677,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39433,
+      "stars": 39497,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -26,11 +26,11 @@
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "alibaba/open-guardrail": {
-      "stars": 175,
+      "stars": 186,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/trae-agent": {
-      "stars": 12245,
+      "stars": 12248,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
@@ -38,55 +38,55 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11247,
+      "stars": 11253,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17333,
+      "stars": 17334,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94370,
+      "stars": 94467,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11068,
+      "stars": 11088,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20069,
+      "stars": 20189,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37512,
+      "stars": 37576,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "infiniflow/ragflow": {
-      "stars": 95501,
+      "stars": 95549,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23968,
+      "stars": 23985,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "bytedance/deer-flow": {
-      "stars": 86415,
+      "stars": 86481,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "google/adk-python": {
-      "stars": 22651,
+      "stars": 22663,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3995,
+      "stars": 3999,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16406,
+      "stars": 16408,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 162996,
+      "stars": 163089,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -94,11 +94,11 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18406,
+      "stars": 18440,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4445,
+      "stars": 4444,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },
@@ -856,6 +856,20 @@
         "html_url": "https://github.com/Tencent/TraceMetis/pull/17",
         "diff_url": "https://github.com/Tencent/TraceMetis/pull/17.diff",
         "patch_url": "https://github.com/Tencent/TraceMetis/pull/17.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 18,
+      "title": "Use the move destination when reconstructing apply_patch edits",
+      "html_url": "https://github.com/Tencent/TraceMetis/pull/18",
+      "repository_url": "https://api.github.com/repos/Tencent/TraceMetis",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/Tencent/TraceMetis/pulls/18",
+        "html_url": "https://github.com/Tencent/TraceMetis/pull/18",
+        "diff_url": "https://github.com/Tencent/TraceMetis/pull/18.diff",
+        "patch_url": "https://github.com/Tencent/TraceMetis/pull/18.patch",
         "merged_at": null
       }
     },
@@ -2376,7 +2390,7 @@
       "title": "feat(datasource): add read-only WeCom Drive file sync",
       "html_url": "https://github.com/Tencent/WeKnora/pull/6604",
       "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/6604",
         "html_url": "https://github.com/Tencent/WeKnora/pull/6604",
@@ -2540,6 +2554,20 @@
       }
     },
     {
+      "number": 88,
+      "title": "fix(telegram): preserve parenthesized filenames in Markdown links",
+      "html_url": "https://github.com/TencentCloud/octop-gateway/pull/88",
+      "repository_url": "https://api.github.com/repos/TencentCloud/octop-gateway",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/TencentCloud/octop-gateway/pulls/88",
+        "html_url": "https://github.com/TencentCloud/octop-gateway/pull/88",
+        "diff_url": "https://github.com/TencentCloud/octop-gateway/pull/88.diff",
+        "patch_url": "https://github.com/TencentCloud/octop-gateway/pull/88.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 122,
       "title": "fix(recall): isolate cached results by effective token budget",
       "html_url": "https://github.com/TencentCloud/octop-memory/pull/122",
@@ -2550,6 +2578,20 @@
         "html_url": "https://github.com/TencentCloud/octop-memory/pull/122",
         "diff_url": "https://github.com/TencentCloud/octop-memory/pull/122.diff",
         "patch_url": "https://github.com/TencentCloud/octop-memory/pull/122.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 124,
+      "title": "fix(search): show late matches in host-file excerpts",
+      "html_url": "https://github.com/TencentCloud/octop-memory/pull/124",
+      "repository_url": "https://api.github.com/repos/TencentCloud/octop-memory",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/TencentCloud/octop-memory/pulls/124",
+        "html_url": "https://github.com/TencentCloud/octop-memory/pull/124",
+        "diff_url": "https://github.com/TencentCloud/octop-memory/pull/124.diff",
+        "patch_url": "https://github.com/TencentCloud/octop-memory/pull/124.patch",
         "merged_at": null
       }
     },

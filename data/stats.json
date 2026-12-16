@@ -1,36 +1,44 @@
 {
-  "updated_at": "2026-12-15T20:52:47.192544+08:00",
+  "updated_at": "2026-12-16T14:09:49.110278+08:00",
   "repos": {
+    "alibaba/open-guardrail": {
+      "stars": 215,
+      "url": "https://github.com/alibaba/open-guardrail"
+    },
+    "agentscope-ai/agentscope": {
+      "stars": 37604,
+      "url": "https://github.com/agentscope-ai/agentscope"
+    },
+    "bytedance/deer-flow": {
+      "stars": 86512,
+      "url": "https://github.com/bytedance/deer-flow"
+    },
     "Tencent/TraceMetis": {
       "stars": 72,
       "url": "https://github.com/Tencent/TraceMetis"
     },
     "TencentCloud/octop-gateway": {
-      "stars": 111,
+      "stars": 112,
       "url": "https://github.com/TencentCloud/octop-gateway"
     },
     "TencentCloud/octop-memory": {
-      "stars": 179,
+      "stars": 181,
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6690,
+      "stars": 6715,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39517,
+      "stars": 39537,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
       "stars": 242,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
-    "alibaba/open-guardrail": {
-      "stars": 189,
-      "url": "https://github.com/alibaba/open-guardrail"
-    },
     "bytedance/trae-agent": {
-      "stars": 12248,
+      "stars": 12251,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
@@ -38,67 +46,59 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11256,
+      "stars": 11259,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17336,
+      "stars": 17335,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94483,
+      "stars": 94525,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11094,
+      "stars": 11103,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20226,
+      "stars": 20281,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
-    "agentscope-ai/agentscope": {
-      "stars": 37585,
-      "url": "https://github.com/agentscope-ai/agentscope"
-    },
     "infiniflow/ragflow": {
-      "stars": 95555,
+      "stars": 95580,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 23989,
+      "stars": 23998,
       "url": "https://github.com/firecrawl/anydoc"
     },
-    "bytedance/deer-flow": {
-      "stars": 86485,
-      "url": "https://github.com/bytedance/deer-flow"
-    },
     "google/adk-python": {
-      "stars": 22665,
+      "stars": 22680,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 3999,
+      "stars": 4000,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16409,
+      "stars": 16411,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163100,
+      "stars": 163136,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
-      "stars": 644,
+      "stars": 645,
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18453,
+      "stars": 18461,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
-      "stars": 4443,
+      "stars": 4444,
       "url": "https://github.com/modelscope/ms-agent"
     }
   },
@@ -2666,6 +2666,20 @@
       }
     },
     {
+      "number": 4807,
+      "title": "fix(rag): avoid repeating the exception name for empty indexing errors",
+      "html_url": "https://github.com/agentscope-ai/agentscope/pull/4807",
+      "repository_url": "https://api.github.com/repos/agentscope-ai/agentscope",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/agentscope-ai/agentscope/pulls/4807",
+        "html_url": "https://github.com/agentscope-ai/agentscope/pull/4807",
+        "diff_url": "https://github.com/agentscope-ai/agentscope/pull/4807.diff",
+        "patch_url": "https://github.com/agentscope-ai/agentscope/pull/4807.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 40,
       "title": "fix(recovery): preserve UTF-8 command evidence across locales",
       "html_url": "https://github.com/alibaba/open-guardrail/pull/40",
@@ -2705,6 +2719,20 @@
         "diff_url": "https://github.com/alibaba/open-guardrail/pull/42.diff",
         "patch_url": "https://github.com/alibaba/open-guardrail/pull/42.patch",
         "merged_at": "2026-12-04T12:37:37Z"
+      }
+    },
+    {
+      "number": 66,
+      "title": "fix(web): show the active end of YAML editor selections",
+      "html_url": "https://github.com/alibaba/open-guardrail/pull/66",
+      "repository_url": "https://api.github.com/repos/alibaba/open-guardrail",
+      "state": "closed",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/open-guardrail/pulls/66",
+        "html_url": "https://github.com/alibaba/open-guardrail/pull/66",
+        "diff_url": "https://github.com/alibaba/open-guardrail/pull/66.diff",
+        "patch_url": "https://github.com/alibaba/open-guardrail/pull/66.patch",
+        "merged_at": "2026-12-15T15:26:19Z"
       }
     },
     {
@@ -2928,6 +2956,20 @@
         "html_url": "https://github.com/bytedance/deer-flow/pull/7980",
         "diff_url": "https://github.com/bytedance/deer-flow/pull/7980.diff",
         "patch_url": "https://github.com/bytedance/deer-flow/pull/7980.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 9349,
+      "title": "fix(skills): validate music prompt and lyrics types before requesting audio",
+      "html_url": "https://github.com/bytedance/deer-flow/pull/9349",
+      "repository_url": "https://api.github.com/repos/bytedance/deer-flow",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/bytedance/deer-flow/pulls/9349",
+        "html_url": "https://github.com/bytedance/deer-flow/pull/9349",
+        "diff_url": "https://github.com/bytedance/deer-flow/pull/9349.diff",
+        "patch_url": "https://github.com/bytedance/deer-flow/pull/9349.patch",
         "merged_at": null
       }
     },

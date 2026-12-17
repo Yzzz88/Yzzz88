@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T11:22:34.417189+08:00",
+  "updated_at": "2026-12-17T18:09:26.694841+08:00",
   "repos": {
     "alibaba/open-guardrail": {
-      "stars": 264,
+      "stars": 267,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37639,
+      "stars": 37660,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "bytedance/deer-flow": {
-      "stars": 86536,
+      "stars": 86562,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -22,15 +22,15 @@
       "url": "https://github.com/TencentCloud/octop-gateway"
     },
     "TencentCloud/octop-memory": {
-      "stars": 181,
+      "stars": 182,
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6789,
+      "stars": 6839,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39589,
+      "stars": 39625,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -42,39 +42,39 @@
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8651,
+      "stars": 8652,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11263,
+      "stars": 11266,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17339,
+      "stars": 17341,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94563,
+      "stars": 94576,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11125,
+      "stars": 11134,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20365,
+      "stars": 20399,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95619,
+      "stars": 95636,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 24013,
+      "stars": 24015,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22690,
+      "stars": 22696,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -86,7 +86,7 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163183,
+      "stars": 163218,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
@@ -94,7 +94,7 @@
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18486,
+      "stars": 18492,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -850,13 +850,13 @@
       "title": "Fix Windows workspace paths in document reconstruction",
       "html_url": "https://github.com/Tencent/TraceMetis/pull/17",
       "repository_url": "https://api.github.com/repos/Tencent/TraceMetis",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/Tencent/TraceMetis/pulls/17",
         "html_url": "https://github.com/Tencent/TraceMetis/pull/17",
         "diff_url": "https://github.com/Tencent/TraceMetis/pull/17.diff",
         "patch_url": "https://github.com/Tencent/TraceMetis/pull/17.patch",
-        "merged_at": null
+        "merged_at": "2026-12-17T07:19:11Z"
       }
     },
     {
@@ -2680,6 +2680,20 @@
       }
     },
     {
+      "number": 4864,
+      "title": "fix(tts): bound OpenAI missing ID error details",
+      "html_url": "https://github.com/agentscope-ai/agentscope/pull/4864",
+      "repository_url": "https://api.github.com/repos/agentscope-ai/agentscope",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/agentscope-ai/agentscope/pulls/4864",
+        "html_url": "https://github.com/agentscope-ai/agentscope/pull/4864",
+        "diff_url": "https://github.com/agentscope-ai/agentscope/pull/4864.diff",
+        "patch_url": "https://github.com/agentscope-ai/agentscope/pull/4864.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 40,
       "title": "fix(recovery): preserve UTF-8 command evidence across locales",
       "html_url": "https://github.com/alibaba/open-guardrail/pull/40",
@@ -2733,6 +2747,20 @@
         "diff_url": "https://github.com/alibaba/open-guardrail/pull/66.diff",
         "patch_url": "https://github.com/alibaba/open-guardrail/pull/66.patch",
         "merged_at": "2026-12-15T15:26:19Z"
+      }
+    },
+    {
+      "number": 84,
+      "title": "fix(web): preserve question marks in audit filter links",
+      "html_url": "https://github.com/alibaba/open-guardrail/pull/84",
+      "repository_url": "https://api.github.com/repos/alibaba/open-guardrail",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/open-guardrail/pulls/84",
+        "html_url": "https://github.com/alibaba/open-guardrail/pull/84",
+        "diff_url": "https://github.com/alibaba/open-guardrail/pull/84.diff",
+        "patch_url": "https://github.com/alibaba/open-guardrail/pull/84.patch",
+        "merged_at": null
       }
     },
     {

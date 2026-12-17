@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T18:09:26.694841+08:00",
+  "updated_at": "2026-12-18T00:30:02.373847+08:00",
   "repos": {
     "alibaba/open-guardrail": {
-      "stars": 267,
+      "stars": 269,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37660,
+      "stars": 37683,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "bytedance/deer-flow": {
-      "stars": 86562,
+      "stars": 86576,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
-      "stars": 74,
+      "stars": 75,
       "url": "https://github.com/Tencent/TraceMetis"
     },
     "TencentCloud/octop-gateway": {
@@ -26,15 +26,15 @@
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6839,
+      "stars": 6852,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39625,
+      "stars": 39637,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
-      "stars": 242,
+      "stars": 243,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "bytedance/trae-agent": {
@@ -46,35 +46,35 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11266,
+      "stars": 11267,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17341,
+      "stars": 17342,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94576,
+      "stars": 94603,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11134,
+      "stars": 11139,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20399,
+      "stars": 20420,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95636,
+      "stars": 95641,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 24015,
+      "stars": 24018,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22696,
+      "stars": 22699,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -86,15 +86,15 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163218,
+      "stars": 163230,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
-      "stars": 645,
+      "stars": 646,
       "url": "https://github.com/langgenius/dify-official-plugins"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18492,
+      "stars": 18500,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
@@ -2670,13 +2670,13 @@
       "title": "fix(rag): avoid repeating the exception name for empty indexing errors",
       "html_url": "https://github.com/agentscope-ai/agentscope/pull/4807",
       "repository_url": "https://api.github.com/repos/agentscope-ai/agentscope",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/agentscope-ai/agentscope/pulls/4807",
         "html_url": "https://github.com/agentscope-ai/agentscope/pull/4807",
         "diff_url": "https://github.com/agentscope-ai/agentscope/pull/4807.diff",
         "patch_url": "https://github.com/agentscope-ai/agentscope/pull/4807.patch",
-        "merged_at": null
+        "merged_at": "2026-12-17T12:35:30Z"
       }
     },
     {
@@ -2754,13 +2754,13 @@
       "title": "fix(web): preserve question marks in audit filter links",
       "html_url": "https://github.com/alibaba/open-guardrail/pull/84",
       "repository_url": "https://api.github.com/repos/alibaba/open-guardrail",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/alibaba/open-guardrail/pulls/84",
         "html_url": "https://github.com/alibaba/open-guardrail/pull/84",
         "diff_url": "https://github.com/alibaba/open-guardrail/pull/84.diff",
         "patch_url": "https://github.com/alibaba/open-guardrail/pull/84.patch",
-        "merged_at": null
+        "merged_at": "2026-12-17T12:14:41Z"
       }
     },
     {

@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18T23:26:31.634821+08:00",
+  "updated_at": "2026-12-19T03:54:48.790583+08:00",
   "repos": {
     "alibaba/open-guardrail": {
       "stars": 270,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37725,
+      "stars": 37733,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "bytedance/deer-flow": {
-      "stars": 86599,
+      "stars": 86604,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -26,11 +26,11 @@
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6920,
+      "stars": 6925,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39681,
+      "stars": 39687,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -46,35 +46,35 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11269,
+      "stars": 11270,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17342,
+      "stars": 17345,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94656,
+      "stars": 94661,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11149,
+      "stars": 11151,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20506,
+      "stars": 20518,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95667,
+      "stars": 95675,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 24033,
+      "stars": 24038,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22715,
+      "stars": 22721,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -86,7 +86,7 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163282,
+      "stars": 163292,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {

@@ -18,50 +18,50 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="865" y="164" class="muted">上游仓库</text>
 <text x="40" y="224" class="muted">最近 90 天 · 合并时间线</text>
 <path d="M46 293H954" class="line"/>
+<circle cx="423.5" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="433.7" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="443.9" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="474.5" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="545.9" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="545.9" cy="273" r="3.8" fill="#8663bf"/>
-<circle cx="627.5" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="647.9" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="647.9" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="464.3" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="535.7" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="535.7" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="617.3" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="637.7" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="637.7" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="688.7" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="698.9" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="698.9" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="698.9" cy="264" r="3.8" fill="#8663bf"/>
+<circle cx="698.9" cy="255" r="3.8" fill="#8663bf"/>
+<circle cx="698.9" cy="246" r="3.8" fill="#8663bf"/>
+<circle cx="698.9" cy="237" r="3.8" fill="#8663bf"/>
+<text x="698.9" y="217" class="muted" text-anchor="middle">12</text>
 <circle cx="709.1" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="709.1" cy="273" r="3.8" fill="#8663bf"/>
 <circle cx="709.1" cy="264" r="3.8" fill="#8663bf"/>
 <circle cx="709.1" cy="255" r="3.8" fill="#8663bf"/>
 <circle cx="709.1" cy="246" r="3.8" fill="#8663bf"/>
 <circle cx="709.1" cy="237" r="3.8" fill="#8663bf"/>
-<text x="709.1" y="217" class="muted" text-anchor="middle">12</text>
+<text x="709.1" y="217" class="muted" text-anchor="middle">40</text>
 <circle cx="719.3" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="719.3" cy="273" r="3.8" fill="#8663bf"/>
 <circle cx="719.3" cy="264" r="3.8" fill="#8663bf"/>
-<circle cx="719.3" cy="255" r="3.8" fill="#8663bf"/>
-<circle cx="719.3" cy="246" r="3.8" fill="#8663bf"/>
-<circle cx="719.3" cy="237" r="3.8" fill="#8663bf"/>
-<text x="719.3" y="217" class="muted" text-anchor="middle">40</text>
-<circle cx="729.6" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="729.6" cy="273" r="3.8" fill="#8663bf"/>
-<circle cx="729.6" cy="264" r="3.8" fill="#8663bf"/>
-<circle cx="760.2" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="760.2" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="750.0" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="750.0" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="770.4" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="770.4" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="770.4" cy="264" r="3.8" fill="#8663bf"/>
 <circle cx="780.6" cy="282" r="3.8" fill="#8663bf"/>
 <circle cx="780.6" cy="273" r="3.8" fill="#8663bf"/>
-<circle cx="780.6" cy="264" r="3.8" fill="#8663bf"/>
 <circle cx="790.8" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="790.8" cy="273" r="3.8" fill="#8663bf"/>
 <circle cx="801.0" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="811.2" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="913.2" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="903.0" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="923.4" cy="282" r="3.8" fill="#8663bf"/>
+<circle cx="923.4" cy="273" r="3.8" fill="#8663bf"/>
+<circle cx="923.4" cy="264" r="3.8" fill="#8663bf"/>
 <circle cx="933.6" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="933.6" cy="273" r="3.8" fill="#8663bf"/>
-<circle cx="933.6" cy="264" r="3.8" fill="#8663bf"/>
 <circle cx="943.8" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="954.0" cy="282" r="3.8" fill="#8663bf"/>
-<circle cx="954.0" cy="273" r="3.8" fill="#8663bf"/>
-<text x="40" y="318" class="muted mono">09-21</text>
-<text x="960" y="318" class="muted mono" text-anchor="end">12-19</text>
+<circle cx="943.8" cy="273" r="3.8" fill="#8663bf"/>
+<text x="40" y="318" class="muted mono">09-22</text>
+<text x="960" y="318" class="muted mono" text-anchor="end">12-20</text>
 <text x="40" y="365" class="muted">上游仓库</text>
 <text x="688" y="365" class="muted" text-anchor="end">已合并</text>
 <text x="806" y="365" class="muted" text-anchor="end">待合并</text>
@@ -243,5 +243,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="960" y="2036" class="muted mono" text-anchor="end">☆ 646</text>
 <path d="M40 2063H960" class="line"/>
 <text x="40" y="2101" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
-<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-19 21:37 (UTC+8)</text>
+<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-20 01:51 (UTC+8)</text>
 </svg>

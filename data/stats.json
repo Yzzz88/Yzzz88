@@ -1,20 +1,24 @@
 {
-  "updated_at": "2026-12-19T15:46:25.021965+08:00",
+  "updated_at": "2026-12-19T21:37:26.213600+08:00",
   "repos": {
     "agentscope-ai/agentscope": {
-      "stars": 37752,
+      "stars": 37760,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
+    "modelscope/ms-agent": {
+      "stars": 4448,
+      "url": "https://github.com/modelscope/ms-agent"
+    },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18526,
+      "stars": 18527,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "alibaba/open-guardrail": {
-      "stars": 274,
+      "stars": 275,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/deer-flow": {
-      "stars": 86611,
+      "stars": 86616,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -30,11 +34,11 @@
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6926,
+      "stars": 6940,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39693,
+      "stars": 39702,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -42,47 +46,47 @@
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "bytedance/trae-agent": {
-      "stars": 12253,
+      "stars": 12254,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "bytedance/flowgram.ai": {
-      "stars": 8654,
+      "stars": 8655,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11268,
+      "stars": 11267,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17349,
+      "stars": 17350,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94675,
+      "stars": 94686,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11153,
+      "stars": 11155,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20543,
+      "stars": 20556,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95692,
+      "stars": 95694,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 24041,
+      "stars": 24045,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22720,
+      "stars": 22725,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 4005,
+      "stars": 4006,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
@@ -90,16 +94,12 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163318,
+      "stars": 163341,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
       "stars": 646,
       "url": "https://github.com/langgenius/dify-official-plugins"
-    },
-    "modelscope/ms-agent": {
-      "stars": 4448,
-      "url": "https://github.com/modelscope/ms-agent"
     }
   },
   "pulls": [
@@ -2736,6 +2736,20 @@
       }
     },
     {
+      "number": 4927,
+      "title": "feat(rag): advertise TIFF and AVIF in the image parser",
+      "html_url": "https://github.com/agentscope-ai/agentscope/pull/4927",
+      "repository_url": "https://api.github.com/repos/agentscope-ai/agentscope",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/agentscope-ai/agentscope/pulls/4927",
+        "html_url": "https://github.com/agentscope-ai/agentscope/pull/4927",
+        "diff_url": "https://github.com/agentscope-ai/agentscope/pull/4927.diff",
+        "patch_url": "https://github.com/agentscope-ai/agentscope/pull/4927.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 40,
       "title": "fix(recovery): preserve UTF-8 command evidence across locales",
       "html_url": "https://github.com/alibaba/open-guardrail/pull/40",
@@ -3404,6 +3418,62 @@
         "html_url": "https://github.com/modelscope/ms-agent/pull/1036",
         "diff_url": "https://github.com/modelscope/ms-agent/pull/1036.diff",
         "patch_url": "https://github.com/modelscope/ms-agent/pull/1036.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1124,
+      "title": "fix(utils): respect zero tail length in artifact previews",
+      "html_url": "https://github.com/modelscope/ms-agent/pull/1124",
+      "repository_url": "https://api.github.com/repos/modelscope/ms-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/modelscope/ms-agent/pulls/1124",
+        "html_url": "https://github.com/modelscope/ms-agent/pull/1124",
+        "diff_url": "https://github.com/modelscope/ms-agent/pull/1124.diff",
+        "patch_url": "https://github.com/modelscope/ms-agent/pull/1124.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1125,
+      "title": "fix(parser): prefer the longest matching TypeScript path alias",
+      "html_url": "https://github.com/modelscope/ms-agent/pull/1125",
+      "repository_url": "https://api.github.com/repos/modelscope/ms-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/modelscope/ms-agent/pulls/1125",
+        "html_url": "https://github.com/modelscope/ms-agent/pull/1125",
+        "diff_url": "https://github.com/modelscope/ms-agent/pull/1125.diff",
+        "patch_url": "https://github.com/modelscope/ms-agent/pull/1125.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1126,
+      "title": "fix(markdown): keep empty cells aligned in PowerPoint tables",
+      "html_url": "https://github.com/modelscope/ms-agent/pull/1126",
+      "repository_url": "https://api.github.com/repos/modelscope/ms-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/modelscope/ms-agent/pulls/1126",
+        "html_url": "https://github.com/modelscope/ms-agent/pull/1126",
+        "diff_url": "https://github.com/modelscope/ms-agent/pull/1126.diff",
+        "patch_url": "https://github.com/modelscope/ms-agent/pull/1126.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 1127,
+      "title": "fix(search): filter arXiv submissions before limiting results",
+      "html_url": "https://github.com/modelscope/ms-agent/pull/1127",
+      "repository_url": "https://api.github.com/repos/modelscope/ms-agent",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/modelscope/ms-agent/pulls/1127",
+        "html_url": "https://github.com/modelscope/ms-agent/pull/1127",
+        "diff_url": "https://github.com/modelscope/ms-agent/pull/1127.diff",
+        "patch_url": "https://github.com/modelscope/ms-agent/pull/1127.patch",
         "merged_at": null
       }
     },

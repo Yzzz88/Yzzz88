@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-19T07:12:37.414240+08:00",
+  "updated_at": "2026-12-19T10:06:17.367421+08:00",
   "repos": {
     "alibaba/open-guardrail": {
       "stars": 271,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37736,
+      "stars": 37739,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "bytedance/deer-flow": {
-      "stars": 86607,
+      "stars": 86606,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -26,11 +26,11 @@
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6929,
+      "stars": 6920,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39686,
+      "stars": 39685,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -50,31 +50,31 @@
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17345,
+      "stars": 17347,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94661,
+      "stars": 94660,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11150,
+      "stars": 11151,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20520,
+      "stars": 20525,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95677,
+      "stars": 95679,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 24039,
+      "stars": 24040,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22722,
+      "stars": 22718,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -86,7 +86,7 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163294,
+      "stars": 163304,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {

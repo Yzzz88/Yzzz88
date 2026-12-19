@@ -1,16 +1,20 @@
 {
-  "updated_at": "2026-12-19T10:06:17.367421+08:00",
+  "updated_at": "2026-12-19T15:46:25.021965+08:00",
   "repos": {
-    "alibaba/open-guardrail": {
-      "stars": 271,
-      "url": "https://github.com/alibaba/open-guardrail"
-    },
     "agentscope-ai/agentscope": {
-      "stars": 37739,
+      "stars": 37752,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
+    "opensandbox-group/OpenSandbox": {
+      "stars": 18526,
+      "url": "https://github.com/opensandbox-group/OpenSandbox"
+    },
+    "alibaba/open-guardrail": {
+      "stars": 274,
+      "url": "https://github.com/alibaba/open-guardrail"
+    },
     "bytedance/deer-flow": {
-      "stars": 86606,
+      "stars": 86611,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -26,11 +30,11 @@
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6920,
+      "stars": 6926,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39685,
+      "stars": 39693,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -46,39 +50,39 @@
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11270,
+      "stars": 11268,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17347,
+      "stars": 17349,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94660,
+      "stars": 94675,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11151,
+      "stars": 11153,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20525,
+      "stars": 20543,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95679,
+      "stars": 95692,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 24040,
+      "stars": 24041,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22718,
+      "stars": 22720,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 4004,
+      "stars": 4005,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
@@ -86,16 +90,12 @@
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163304,
+      "stars": 163318,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {
       "stars": 646,
       "url": "https://github.com/langgenius/dify-official-plugins"
-    },
-    "opensandbox-group/OpenSandbox": {
-      "stars": 18525,
-      "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "modelscope/ms-agent": {
       "stars": 4448,
@@ -2694,6 +2694,48 @@
       }
     },
     {
+      "number": 4916,
+      "title": "fix(tts): reject whitespace-only voice and consent IDs",
+      "html_url": "https://github.com/agentscope-ai/agentscope/pull/4916",
+      "repository_url": "https://api.github.com/repos/agentscope-ai/agentscope",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/agentscope-ai/agentscope/pulls/4916",
+        "html_url": "https://github.com/agentscope-ai/agentscope/pull/4916",
+        "diff_url": "https://github.com/agentscope-ai/agentscope/pull/4916.diff",
+        "patch_url": "https://github.com/agentscope-ai/agentscope/pull/4916.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 4917,
+      "title": "fix(tts): reject boolean MiniMax voice cloning status codes",
+      "html_url": "https://github.com/agentscope-ai/agentscope/pull/4917",
+      "repository_url": "https://api.github.com/repos/agentscope-ai/agentscope",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/agentscope-ai/agentscope/pulls/4917",
+        "html_url": "https://github.com/agentscope-ai/agentscope/pull/4917",
+        "diff_url": "https://github.com/agentscope-ai/agentscope/pull/4917.diff",
+        "patch_url": "https://github.com/agentscope-ai/agentscope/pull/4917.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 4919,
+      "title": "fix(rag): preserve literal HTML breaks in Markdown table cells",
+      "html_url": "https://github.com/agentscope-ai/agentscope/pull/4919",
+      "repository_url": "https://api.github.com/repos/agentscope-ai/agentscope",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/agentscope-ai/agentscope/pulls/4919",
+        "html_url": "https://github.com/agentscope-ai/agentscope/pull/4919",
+        "diff_url": "https://github.com/agentscope-ai/agentscope/pull/4919.diff",
+        "patch_url": "https://github.com/agentscope-ai/agentscope/pull/4919.patch",
+        "merged_at": null
+      }
+    },
+    {
       "number": 40,
       "title": "fix(recovery): preserve UTF-8 command evidence across locales",
       "html_url": "https://github.com/alibaba/open-guardrail/pull/40",
@@ -2761,6 +2803,34 @@
         "diff_url": "https://github.com/alibaba/open-guardrail/pull/84.diff",
         "patch_url": "https://github.com/alibaba/open-guardrail/pull/84.patch",
         "merged_at": "2026-12-17T12:14:41Z"
+      }
+    },
+    {
+      "number": 98,
+      "title": "fix(web): reload the first audit page when filters are reapplied",
+      "html_url": "https://github.com/alibaba/open-guardrail/pull/98",
+      "repository_url": "https://api.github.com/repos/alibaba/open-guardrail",
+      "state": "closed",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/open-guardrail/pulls/98",
+        "html_url": "https://github.com/alibaba/open-guardrail/pull/98",
+        "diff_url": "https://github.com/alibaba/open-guardrail/pull/98.diff",
+        "patch_url": "https://github.com/alibaba/open-guardrail/pull/98.patch",
+        "merged_at": "2026-12-19T07:29:15Z"
+      }
+    },
+    {
+      "number": 99,
+      "title": "fix(web): respect explicit YAML block indentation in the editor",
+      "html_url": "https://github.com/alibaba/open-guardrail/pull/99",
+      "repository_url": "https://api.github.com/repos/alibaba/open-guardrail",
+      "state": "closed",
+      "pull_request": {
+        "url": "https://api.github.com/repos/alibaba/open-guardrail/pulls/99",
+        "html_url": "https://github.com/alibaba/open-guardrail/pull/99",
+        "diff_url": "https://github.com/alibaba/open-guardrail/pull/99.diff",
+        "patch_url": "https://github.com/alibaba/open-guardrail/pull/99.patch",
+        "merged_at": "2026-12-19T07:36:45Z"
       }
     },
     {
@@ -3362,6 +3432,62 @@
         "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/2483",
         "diff_url": "https://github.com/opensandbox-group/OpenSandbox/pull/2483.diff",
         "patch_url": "https://github.com/opensandbox-group/OpenSandbox/pull/2483.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 3935,
+      "title": "fix(cli): accept UTF-8 BOM in JSON input files",
+      "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3935",
+      "repository_url": "https://api.github.com/repos/opensandbox-group/OpenSandbox",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/opensandbox-group/OpenSandbox/pulls/3935",
+        "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3935",
+        "diff_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3935.diff",
+        "patch_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3935.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 3937,
+      "title": "fix(cli): render dictionary keys as literal text in tables",
+      "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3937",
+      "repository_url": "https://api.github.com/repos/opensandbox-group/OpenSandbox",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/opensandbox-group/OpenSandbox/pulls/3937",
+        "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3937",
+        "diff_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3937.diff",
+        "patch_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3937.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 3938,
+      "title": "fix(sdk-python): fall back when the sandbox domain is blank",
+      "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3938",
+      "repository_url": "https://api.github.com/repos/opensandbox-group/OpenSandbox",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/opensandbox-group/OpenSandbox/pulls/3938",
+        "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3938",
+        "diff_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3938.diff",
+        "patch_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3938.patch",
+        "merged_at": null
+      }
+    },
+    {
+      "number": 3939,
+      "title": "test(sdk-python): cover gzip-compressed legacy events in async streams",
+      "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3939",
+      "repository_url": "https://api.github.com/repos/opensandbox-group/OpenSandbox",
+      "state": "open",
+      "pull_request": {
+        "url": "https://api.github.com/repos/opensandbox-group/OpenSandbox/pulls/3939",
+        "html_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3939",
+        "diff_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3939.diff",
+        "patch_url": "https://github.com/opensandbox-group/OpenSandbox/pull/3939.patch",
         "merged_at": null
       }
     },

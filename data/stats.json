@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:27:34.435424+08:00",
+  "updated_at": "2026-12-20T10:06:09.750068+08:00",
   "repos": {
     "agentscope-ai/agentscope": {
       "stars": 37771,
@@ -18,7 +18,7 @@
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/deer-flow": {
-      "stars": 86633,
+      "stars": 86636,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -34,11 +34,11 @@
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "Tencent/LoopForge": {
-      "stars": 6950,
+      "stars": 6954,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39707,
+      "stars": 39708,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -62,7 +62,7 @@
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94700,
+      "stars": 94702,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
@@ -70,11 +70,11 @@
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20572,
+      "stars": 20578,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95705,
+      "stars": 95707,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
@@ -82,7 +82,7 @@
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22734,
+      "stars": 22736,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
@@ -90,11 +90,11 @@
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16414,
+      "stars": 16415,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify": {
-      "stars": 163354,
+      "stars": 163357,
       "url": "https://github.com/langgenius/dify"
     },
     "langgenius/dify-official-plugins": {

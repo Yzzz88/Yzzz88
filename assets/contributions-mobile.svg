@@ -117,7 +117,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="1513" class="muted mono" style="font-size:16px">NVIDIA</text>
 <text x="24" y="1542" class="mono" font-size="19" font-weight="600">auto-ontology</text>
 <text x="24" y="1572" font-size="16">已合并 0 · 待合并 14</text>
-<text x="296" y="1572" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 20.6k</text>
+<text x="296" y="1572" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 20.7k</text>
 <rect x="12" y="1602" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="1625" class="muted mono" style="font-size:16px">bytedance</text>
 <text x="24" y="1654" class="mono" font-size="19" font-weight="600">trae-agent</text>
@@ -172,12 +172,12 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="2745" class="muted mono" style="font-size:16px">PaddlePaddle</text>
 <text x="24" y="2774" class="mono" font-size="19" font-weight="600">PaddleOCR</text>
 <text x="24" y="2804" font-size="16">已合并 0 · 待合并 1</text>
-<text x="296" y="2804" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 94.7k</text>
+<text x="296" y="2804" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 94.8k</text>
 <rect x="12" y="2834" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="2857" class="muted mono" style="font-size:16px">google</text>
 <text x="24" y="2886" class="mono" font-size="19" font-weight="600">adk-python</text>
 <text x="24" y="2916" font-size="16">已合并 0 · 待合并 1</text>
-<text x="296" y="2916" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 22.7k</text>
+<text x="296" y="2916" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 22.8k</text>
 <rect x="12" y="2946" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="2969" class="muted mono" style="font-size:16px">evalstate</text>
 <text x="24" y="2998" class="mono" font-size="19" font-weight="600">fast-agent</text>
@@ -187,7 +187,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="3081" class="muted mono" style="font-size:16px">langgenius</text>
 <text x="24" y="3110" class="mono" font-size="19" font-weight="600">dify-official-plugins</text>
 <text x="24" y="3140" font-size="16">已合并 0 · 待合并 0</text>
-<text x="296" y="3140" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 646</text>
+<text x="296" y="3140" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 647</text>
 <text x="12" y="3198" class="muted" style="font-size:17px">每 5 分钟检查 · 变化时更新</text>
-<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-21 08:35 (UTC+8)</text>
+<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-21 14:11 (UTC+8)</text>
 </svg>

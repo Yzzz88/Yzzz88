@@ -14,7 +14,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="44" y="158" font-size="18">待合并 PR</text>
 <text x="175" y="160" font-size="28" font-weight="600">25</text>
 <text x="207" y="158" font-size="18">上游仓库</text>
-<text x="12" y="196" class="muted" style="font-size:17px">近 30 天 +75 个已合并 PR</text>
+<text x="12" y="196" class="muted" style="font-size:17px">近 30 天 +74 个已合并 PR</text>
 <text x="12" y="234" font-size="17">最近 90 天 · 合并时间线</text>
 <path d="M18 296H302" class="line"/>
 <circle cx="123.3" cy="286" r="3.5" fill="#8663bf"/>
@@ -72,12 +72,12 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="505" class="muted mono" style="font-size:16px">alibaba</text>
 <text x="24" y="534" class="mono" font-size="19" font-weight="600">open-guardrail</text>
 <text x="24" y="564" font-size="16">已合并 7 · 待合并 0</text>
-<text x="296" y="564" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 287</text>
+<text x="296" y="564" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 288</text>
 <rect x="12" y="594" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="617" class="muted mono" style="font-size:16px">agentscope-ai</text>
 <text x="24" y="646" class="mono" font-size="19" font-weight="600">agentscope</text>
 <text x="24" y="676" font-size="16">已合并 6 · 待合并 5</text>
-<text x="296" y="676" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 37.9k</text>
+<text x="296" y="676" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 38.0k</text>
 <rect x="12" y="706" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="729" class="muted mono" style="font-size:16px">opensandbox-group</text>
 <text x="24" y="758" class="mono" font-size="19" font-weight="600">OpenSandbox</text>
@@ -112,7 +112,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="1401" class="muted mono" style="font-size:16px">Tencent</text>
 <text x="24" y="1430" class="mono" font-size="19" font-weight="600">LoopForge</text>
 <text x="24" y="1460" font-size="16">已合并 0 · 待合并 30</text>
-<text x="296" y="1460" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 7.0k</text>
+<text x="296" y="1460" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 7.1k</text>
 <rect x="12" y="1490" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="1513" class="muted mono" style="font-size:16px">NVIDIA</text>
 <text x="24" y="1542" class="mono" font-size="19" font-weight="600">auto-ontology</text>
@@ -137,7 +137,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="1961" class="muted mono" style="font-size:16px">QwenLM</text>
 <text x="24" y="1990" class="mono" font-size="19" font-weight="600">Qwen-Agent</text>
 <text x="24" y="2020" font-size="16">已合并 0 · 待合并 5</text>
-<text x="296" y="2020" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 17.4k</text>
+<text x="296" y="2020" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 17.3k</text>
 <rect x="12" y="2050" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="2073" class="muted mono" style="font-size:16px">alibaba</text>
 <text x="24" y="2102" class="mono" font-size="19" font-weight="600">qz-browser-agent</text>
@@ -189,5 +189,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="3140" font-size="16">已合并 0 · 待合并 0</text>
 <text x="296" y="3140" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 646</text>
 <text x="12" y="3198" class="muted" style="font-size:17px">每 5 分钟检查 · 变化时更新</text>
-<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-24 09:38 (UTC+8)</text>
+<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-24 15:50 (UTC+8)</text>
 </svg>

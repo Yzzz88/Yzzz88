@@ -138,7 +138,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1031" class="mono" font-size="16" font-weight="600">Tencent/LoopForge</text>
 <text x="688" y="1031" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1031" font-size="17" text-anchor="end" style="fill:#8061bb">30</text>
-<text x="960" y="1031" class="muted mono" text-anchor="end">☆ 7.1k</text>
+<text x="960" y="1031" class="muted mono" text-anchor="end">☆ 7.0k</text>
 <path d="M40 1058H960" class="line"/>
 <rect x="40" y="1081" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="1098" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">A</text>
@@ -166,7 +166,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1299" class="mono" font-size="16" font-weight="600">modelscope/ms-agent</text>
 <text x="688" y="1299" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1299" font-size="17" text-anchor="end" style="fill:#8061bb">6</text>
-<text x="960" y="1299" class="muted mono" text-anchor="end">☆ 4.4k</text>
+<text x="960" y="1299" class="muted mono" text-anchor="end">☆ 4.5k</text>
 <path d="M40 1326H960" class="line"/>
 <rect x="40" y="1349" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="1366" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">Q</text>
@@ -246,5 +246,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="960" y="2036" class="muted mono" text-anchor="end">☆ 646</text>
 <path d="M40 2063H960" class="line"/>
 <text x="40" y="2101" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
-<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-24 05:26 (UTC+8)</text>
+<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-24 09:38 (UTC+8)</text>
 </svg>

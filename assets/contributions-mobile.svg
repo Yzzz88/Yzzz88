@@ -14,55 +14,55 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="44" y="158" font-size="18">待合并 PR</text>
 <text x="175" y="160" font-size="28" font-weight="600">25</text>
 <text x="207" y="158" font-size="18">上游仓库</text>
-<text x="12" y="196" class="muted" style="font-size:17px">近 30 天 +74 个已合并 PR</text>
+<text x="12" y="196" class="muted" style="font-size:17px">近 30 天 +23 个已合并 PR</text>
 <text x="12" y="234" font-size="17">最近 90 天 · 合并时间线</text>
 <path d="M18 296H302" class="line"/>
+<circle cx="116.9" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="120.1" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="123.3" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="132.9" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="155.2" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="155.2" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="180.7" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="187.1" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="187.1" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="129.7" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="152.0" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="152.0" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="177.6" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="183.9" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="183.9" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="199.9" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="203.1" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="203.1" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="203.1" cy="270" r="3.5" fill="#8663bf"/>
+<circle cx="203.1" cy="262" r="3.5" fill="#8663bf"/>
+<circle cx="203.1" cy="254" r="3.5" fill="#8663bf"/>
+<text x="203.1" y="242" font-size="14" text-anchor="middle">12</text>
 <circle cx="206.3" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="206.3" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="206.3" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="206.3" cy="262" r="3.5" fill="#8663bf"/>
 <circle cx="206.3" cy="254" r="3.5" fill="#8663bf"/>
-<text x="206.3" y="242" font-size="14" text-anchor="middle">12</text>
+<text x="206.3" y="242" font-size="14" text-anchor="middle">40</text>
 <circle cx="209.5" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="209.5" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="209.5" cy="270" r="3.5" fill="#8663bf"/>
-<circle cx="209.5" cy="262" r="3.5" fill="#8663bf"/>
-<circle cx="209.5" cy="254" r="3.5" fill="#8663bf"/>
-<text x="209.5" y="242" font-size="14" text-anchor="middle">40</text>
-<circle cx="212.7" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="212.7" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="212.7" cy="270" r="3.5" fill="#8663bf"/>
-<circle cx="222.2" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="222.2" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="219.0" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="219.0" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="225.4" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="225.4" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="225.4" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="228.6" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="228.6" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="228.6" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="231.8" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="231.8" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="235.0" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="238.2" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="270.1" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="266.9" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="273.3" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="273.3" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="273.3" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="276.5" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="276.5" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="276.5" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="279.7" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="279.7" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="282.9" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="282.9" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="286.0" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="286.0" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="286.0" cy="270" r="3.5" fill="#8663bf"/>
-<circle cx="302.0" cy="286" r="3.5" fill="#8663bf"/>
-<text x="12" y="321" class="muted mono" style="font-size:15px">09-27</text>
-<text x="308" y="321" class="muted mono" text-anchor="end" style="font-size:15px">12-25</text>
+<circle cx="282.9" cy="270" r="3.5" fill="#8663bf"/>
+<circle cx="298.8" cy="286" r="3.5" fill="#8663bf"/>
+<text x="12" y="321" class="muted mono" style="font-size:15px">09-28</text>
+<text x="308" y="321" class="muted mono" text-anchor="end" style="font-size:15px">12-26</text>
 <text x="12" y="356" font-size="20" font-weight="600">上游仓库</text>
 <rect x="12" y="370" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="393" class="muted mono" style="font-size:16px">Tencent</text>
@@ -190,5 +190,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="3140" font-size="16">已合并 0 · 待合并 0</text>
 <text x="296" y="3140" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 646</text>
 <text x="12" y="3198" class="muted" style="font-size:17px">每 5 分钟检查 · 变化时更新</text>
-<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-25 22:27 (UTC+8)</text>
+<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-26 03:59 (UTC+8)</text>
 </svg>

@@ -180,7 +180,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1433" class="mono" font-size="16" font-weight="600">alibaba/qz-browser-agent</text>
 <text x="688" y="1433" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1433" font-size="17" text-anchor="end" style="fill:#8061bb">5</text>
-<text x="960" y="1433" class="muted mono" text-anchor="end">☆ 245</text>
+<text x="960" y="1433" class="muted mono" text-anchor="end">☆ 246</text>
 <path d="M40 1460H960" class="line"/>
 <rect x="40" y="1483" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="1500" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">D</text>
@@ -201,7 +201,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1634" class="mono" font-size="16" font-weight="600">TencentCloud/octop-gateway</text>
 <text x="688" y="1634" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1634" font-size="17" text-anchor="end" style="fill:#8061bb">3</text>
-<text x="960" y="1634" class="muted mono" text-anchor="end">☆ 112</text>
+<text x="960" y="1634" class="muted mono" text-anchor="end">☆ 114</text>
 <path d="M40 1661H960" class="line"/>
 <rect x="40" y="1684" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="1701" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">A</text>
@@ -222,7 +222,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="1835" class="mono" font-size="16" font-weight="600">PaddlePaddle/PaddleOCR</text>
 <text x="688" y="1835" font-size="17" font-weight="600" text-anchor="end">0</text>
 <text x="806" y="1835" font-size="17" text-anchor="end" style="fill:#8061bb">1</text>
-<text x="960" y="1835" class="muted mono" text-anchor="end">☆ 94.9k</text>
+<text x="960" y="1835" class="muted mono" text-anchor="end">☆ 95.0k</text>
 <path d="M40 1862H960" class="line"/>
 <rect x="40" y="1885" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="1902" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">A</text>
@@ -246,5 +246,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="960" y="2036" class="muted mono" text-anchor="end">☆ 646</text>
 <path d="M40 2063H960" class="line"/>
 <text x="40" y="2101" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
-<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-25 08:40 (UTC+8)</text>
+<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-25 14:56 (UTC+8)</text>
 </svg>

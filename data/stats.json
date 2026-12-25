@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:40:01.898434+08:00",
+  "updated_at": "2026-12-25T14:56:43.298344+08:00",
   "repos": {
     "bytedance/flowgram.ai": {
       "stars": 8665,
@@ -18,19 +18,19 @@
       "url": "https://github.com/TencentCloud/octop-memory"
     },
     "TencentCloud/octop-gateway": {
-      "stars": 112,
+      "stars": 114,
       "url": "https://github.com/TencentCloud/octop-gateway"
     },
     "langgenius/dify": {
-      "stars": 163673,
+      "stars": 163691,
       "url": "https://github.com/langgenius/dify"
     },
     "agentscope-ai/agentscope": {
-      "stars": 37991,
+      "stars": 38008,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18610,
+      "stars": 18614,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "alibaba/open-guardrail": {
@@ -38,7 +38,7 @@
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/deer-flow": {
-      "stars": 86764,
+      "stars": 86773,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -46,15 +46,15 @@
       "url": "https://github.com/Tencent/TraceMetis"
     },
     "Tencent/LoopForge": {
-      "stars": 7092,
+      "stars": 7111,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 39990,
+      "stars": 40004,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
-      "stars": 245,
+      "stars": 246,
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "bytedance/trae-agent": {
@@ -62,23 +62,23 @@
       "url": "https://github.com/bytedance/trae-agent"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11284,
+      "stars": 11285,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 94940,
+      "stars": 94956,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11220,
+      "stars": 11225,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 20933,
+      "stars": 20943,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95860,
+      "stars": 95874,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
@@ -86,15 +86,15 @@
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22813,
+      "stars": 22815,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 4016,
+      "stars": 4019,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
-      "stars": 16422,
+      "stars": 16423,
       "url": "https://github.com/zauberzeug/nicegui"
     },
     "langgenius/dify-official-plugins": {

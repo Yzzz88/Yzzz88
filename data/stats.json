@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:15:56.040594+08:00",
+  "updated_at": "2026-12-27T07:41:47.795047+08:00",
   "repos": {
     "bytedance/flowgram.ai": {
       "stars": 8666,
@@ -22,15 +22,15 @@
       "url": "https://github.com/TencentCloud/octop-gateway"
     },
     "langgenius/dify": {
-      "stars": 163759,
+      "stars": 163768,
       "url": "https://github.com/langgenius/dify"
     },
     "agentscope-ai/agentscope": {
-      "stars": 38053,
+      "stars": 38054,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18635,
+      "stars": 18638,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "alibaba/open-guardrail": {
@@ -38,7 +38,7 @@
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/deer-flow": {
-      "stars": 86807,
+      "stars": 86809,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -50,7 +50,7 @@
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 40067,
+      "stars": 40068,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -66,19 +66,19 @@
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 95018,
+      "stars": 95024,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11243,
+      "stars": 11244,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 21013,
+      "stars": 21016,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95926,
+      "stars": 95927,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {

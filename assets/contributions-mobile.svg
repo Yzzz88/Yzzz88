@@ -14,56 +14,56 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="44" y="158" font-size="18">待合并 PR</text>
 <text x="175" y="160" font-size="28" font-weight="600">25</text>
 <text x="207" y="158" font-size="18">上游仓库</text>
-<text x="12" y="196" class="muted" style="font-size:17px">近 30 天 +22 个已合并 PR</text>
+<text x="12" y="196" class="muted" style="font-size:17px">近 30 天 +21 个已合并 PR</text>
 <text x="12" y="234" font-size="17">最近 90 天 · 合并时间线</text>
 <path d="M18 296H302" class="line"/>
+<circle cx="110.5" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="113.7" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="116.9" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="126.5" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="148.8" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="148.8" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="174.4" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="180.7" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="180.7" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="123.3" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="145.6" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="145.6" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="171.2" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="177.6" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="177.6" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="193.5" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="196.7" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="196.7" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="196.7" cy="270" r="3.5" fill="#8663bf"/>
+<circle cx="196.7" cy="262" r="3.5" fill="#8663bf"/>
+<circle cx="196.7" cy="254" r="3.5" fill="#8663bf"/>
+<text x="196.7" y="242" font-size="14" text-anchor="middle">12</text>
 <circle cx="199.9" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="199.9" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="199.9" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="199.9" cy="262" r="3.5" fill="#8663bf"/>
 <circle cx="199.9" cy="254" r="3.5" fill="#8663bf"/>
-<text x="199.9" y="242" font-size="14" text-anchor="middle">12</text>
+<text x="199.9" y="242" font-size="14" text-anchor="middle">40</text>
 <circle cx="203.1" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="203.1" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="203.1" cy="270" r="3.5" fill="#8663bf"/>
-<circle cx="203.1" cy="262" r="3.5" fill="#8663bf"/>
-<circle cx="203.1" cy="254" r="3.5" fill="#8663bf"/>
-<text x="203.1" y="242" font-size="14" text-anchor="middle">40</text>
-<circle cx="206.3" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="206.3" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="206.3" cy="270" r="3.5" fill="#8663bf"/>
-<circle cx="215.8" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="215.8" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="212.7" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="212.7" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="219.0" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="219.0" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="219.0" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="222.2" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="222.2" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="222.2" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="225.4" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="225.4" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="228.6" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="231.8" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="263.7" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="260.5" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="266.9" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="266.9" cy="278" r="3.5" fill="#8663bf"/>
+<circle cx="266.9" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="270.1" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="270.1" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="270.1" cy="270" r="3.5" fill="#8663bf"/>
 <circle cx="273.3" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="273.3" cy="278" r="3.5" fill="#8663bf"/>
 <circle cx="276.5" cy="286" r="3.5" fill="#8663bf"/>
 <circle cx="276.5" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="279.7" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="279.7" cy="278" r="3.5" fill="#8663bf"/>
-<circle cx="279.7" cy="270" r="3.5" fill="#8663bf"/>
-<circle cx="295.6" cy="286" r="3.5" fill="#8663bf"/>
-<circle cx="302.0" cy="286" r="3.5" fill="#8663bf"/>
-<text x="12" y="321" class="muted mono" style="font-size:15px">09-29</text>
-<text x="308" y="321" class="muted mono" text-anchor="end" style="font-size:15px">12-27</text>
+<circle cx="276.5" cy="270" r="3.5" fill="#8663bf"/>
+<circle cx="292.4" cy="286" r="3.5" fill="#8663bf"/>
+<circle cx="298.8" cy="286" r="3.5" fill="#8663bf"/>
+<text x="12" y="321" class="muted mono" style="font-size:15px">09-30</text>
+<text x="308" y="321" class="muted mono" text-anchor="end" style="font-size:15px">12-28</text>
 <text x="12" y="356" font-size="20" font-weight="600">上游仓库</text>
 <rect x="12" y="370" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="393" class="muted mono" style="font-size:16px">Tencent</text>
@@ -94,7 +94,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="953" class="muted mono" style="font-size:16px">Tencent</text>
 <text x="24" y="982" class="mono" font-size="19" font-weight="600">BrowserSkill</text>
 <text x="24" y="1012" font-size="16">已合并 2 · 待合并 0</text>
-<text x="296" y="1012" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 11.2k</text>
+<text x="296" y="1012" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 11.3k</text>
 <rect x="12" y="1042" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="1065" class="muted mono" style="font-size:16px">Tencent</text>
 <text x="24" y="1094" class="mono" font-size="19" font-weight="600">TraceMetis</text>
@@ -154,12 +154,12 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="2297" class="muted mono" style="font-size:16px">TencentCloud</text>
 <text x="24" y="2326" class="mono" font-size="19" font-weight="600">octop-memory</text>
 <text x="24" y="2356" font-size="16">已合并 0 · 待合并 3</text>
-<text x="296" y="2356" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 187</text>
+<text x="296" y="2356" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 188</text>
 <rect x="12" y="2386" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="2409" class="muted mono" style="font-size:16px">TencentCloud</text>
 <text x="24" y="2438" class="mono" font-size="19" font-weight="600">octop-gateway</text>
 <text x="24" y="2468" font-size="16">已合并 0 · 待合并 3</text>
-<text x="296" y="2468" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 114</text>
+<text x="296" y="2468" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 115</text>
 <rect x="12" y="2498" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="2521" class="muted mono" style="font-size:16px">firecrawl</text>
 <text x="24" y="2550" class="mono" font-size="19" font-weight="600">anydoc</text>
@@ -169,7 +169,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="2633" class="muted mono" style="font-size:16px">infiniflow</text>
 <text x="24" y="2662" class="mono" font-size="19" font-weight="600">ragflow</text>
 <text x="24" y="2692" font-size="16">已合并 0 · 待合并 1</text>
-<text x="296" y="2692" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 95.9k</text>
+<text x="296" y="2692" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 96.0k</text>
 <rect x="12" y="2722" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="2745" class="muted mono" style="font-size:16px">PaddlePaddle</text>
 <text x="24" y="2774" class="mono" font-size="19" font-weight="600">PaddleOCR</text>
@@ -179,7 +179,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="2857" class="muted mono" style="font-size:16px">google</text>
 <text x="24" y="2886" class="mono" font-size="19" font-weight="600">adk-python</text>
 <text x="24" y="2916" font-size="16">已合并 0 · 待合并 1</text>
-<text x="296" y="2916" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 22.8k</text>
+<text x="296" y="2916" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 22.9k</text>
 <rect x="12" y="2946" width="296" height="100" rx="8" fill="#faf9fc" stroke="#eeedf2"/>
 <text x="24" y="2969" class="muted mono" style="font-size:16px">evalstate</text>
 <text x="24" y="2998" class="mono" font-size="19" font-weight="600">fast-agent</text>
@@ -191,5 +191,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="24" y="3140" font-size="16">已合并 0 · 待合并 0</text>
 <text x="296" y="3140" class="mono" font-size="16" text-anchor="end" style="fill:#8061bb">☆ 646</text>
 <text x="12" y="3198" class="muted" style="font-size:17px">每 5 分钟检查 · 变化时更新</text>
-<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-27 17:31 (UTC+8)</text>
+<text x="12" y="3229" class="muted mono" style="font-size:15px">2026-12-28 00:29 (UTC+8)</text>
 </svg>

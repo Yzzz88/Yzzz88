@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T07:41:47.795047+08:00",
+  "updated_at": "2026-12-27T10:51:12.562434+08:00",
   "repos": {
     "bytedance/flowgram.ai": {
       "stars": 8666,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17352,
+      "stars": 17353,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "modelscope/ms-agent": {
@@ -22,11 +22,11 @@
       "url": "https://github.com/TencentCloud/octop-gateway"
     },
     "langgenius/dify": {
-      "stars": 163768,
+      "stars": 163774,
       "url": "https://github.com/langgenius/dify"
     },
     "agentscope-ai/agentscope": {
-      "stars": 38054,
+      "stars": 38055,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "opensandbox-group/OpenSandbox": {
@@ -38,7 +38,7 @@
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/deer-flow": {
-      "stars": 86809,
+      "stars": 86812,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -46,11 +46,11 @@
       "url": "https://github.com/Tencent/TraceMetis"
     },
     "Tencent/LoopForge": {
-      "stars": 7157,
+      "stars": 7161,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 40068,
+      "stars": 40073,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -66,19 +66,19 @@
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 95024,
+      "stars": 95031,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11244,
+      "stars": 11246,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 21016,
+      "stars": 21018,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 95927,
+      "stars": 95928,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
@@ -86,11 +86,11 @@
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22841,
+      "stars": 22842,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 4020,
+      "stars": 4019,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {

@@ -11,7 +11,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <path d="M40 56H960" class="line"/>
 <text x="40" y="148" font-size="76" font-weight="700" letter-spacing="-3">85</text>
 <text x="145" y="142" font-size="23" font-weight="600">个 PR 已合并</text>
-<text x="40" y="182" class="muted">近 30 天 +24 · 投向他人的公开仓库</text>
+<text x="40" y="182" class="muted">近 30 天 +22 · 投向他人的公开仓库</text>
 <text x="694" y="135" font-size="33" font-weight="600">158</text>
 <text x="694" y="164" class="muted">待合并 PR</text>
 <text x="865" y="135" font-size="33" font-weight="600">25</text>
@@ -91,7 +91,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="80" y="562" class="mono" font-size="16" font-weight="600">alibaba/open-guardrail</text>
 <text x="688" y="562" font-size="17" font-weight="600" text-anchor="end">7</text>
 <text x="806" y="562" font-size="17" text-anchor="end" style="fill:#8061bb">0</text>
-<text x="960" y="562" class="muted mono" text-anchor="end">☆ 293</text>
+<text x="960" y="562" class="muted mono" text-anchor="end">☆ 294</text>
 <path d="M40 589H960" class="line"/>
 <rect x="40" y="612" width="24" height="24" rx="5" fill="#f2eef9"/>
 <text x="52" y="629" font-size="14" font-weight="700" text-anchor="middle" style="fill:#8061bb">O</text>
@@ -248,5 +248,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft Ya
 <text x="960" y="2036" class="muted mono" text-anchor="end">☆ 646</text>
 <path d="M40 2063H960" class="line"/>
 <text x="40" y="2101" class="muted">GitHub REST API · 每 5 分钟检查 · 变化时更新</text>
-<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-27 10:51 (UTC+8)</text>
+<text x="960" y="2101" class="muted mono" text-anchor="end">2026-12-27 17:31 (UTC+8)</text>
 </svg>

@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-30T10:49:47.273803+08:00",
+  "updated_at": "2026-12-30T17:57:39.955509+08:00",
   "repos": {
     "bytedance/flowgram.ai": {
-      "stars": 8666,
+      "stars": 8665,
       "url": "https://github.com/bytedance/flowgram.ai"
     },
     "QwenLM/Qwen-Agent": {
-      "stars": 17360,
+      "stars": 17361,
       "url": "https://github.com/QwenLM/Qwen-Agent"
     },
     "modelscope/ms-agent": {
@@ -22,23 +22,23 @@
       "url": "https://github.com/TencentCloud/octop-gateway"
     },
     "langgenius/dify": {
-      "stars": 163959,
+      "stars": 163972,
       "url": "https://github.com/langgenius/dify"
     },
     "agentscope-ai/agentscope": {
-      "stars": 38157,
+      "stars": 38168,
       "url": "https://github.com/agentscope-ai/agentscope"
     },
     "opensandbox-group/OpenSandbox": {
-      "stars": 18693,
+      "stars": 18699,
       "url": "https://github.com/opensandbox-group/OpenSandbox"
     },
     "alibaba/open-guardrail": {
-      "stars": 298,
+      "stars": 304,
       "url": "https://github.com/alibaba/open-guardrail"
     },
     "bytedance/deer-flow": {
-      "stars": 87506,
+      "stars": 87619,
       "url": "https://github.com/bytedance/deer-flow"
     },
     "Tencent/TraceMetis": {
@@ -46,11 +46,11 @@
       "url": "https://github.com/Tencent/TraceMetis"
     },
     "Tencent/LoopForge": {
-      "stars": 7321,
+      "stars": 7342,
       "url": "https://github.com/Tencent/LoopForge"
     },
     "Tencent/WeKnora": {
-      "stars": 40262,
+      "stars": 40293,
       "url": "https://github.com/Tencent/WeKnora"
     },
     "alibaba/qz-browser-agent": {
@@ -58,39 +58,39 @@
       "url": "https://github.com/alibaba/qz-browser-agent"
     },
     "bytedance/trae-agent": {
-      "stars": 12262,
+      "stars": 12259,
       "url": "https://github.com/bytedance/trae-agent"
     },
     "alibaba/spring-ai-alibaba": {
-      "stars": 11298,
+      "stars": 11301,
       "url": "https://github.com/alibaba/spring-ai-alibaba"
     },
     "PaddlePaddle/PaddleOCR": {
-      "stars": 95169,
+      "stars": 95192,
       "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     "Tencent/BrowserSkill": {
-      "stars": 11281,
+      "stars": 11284,
       "url": "https://github.com/Tencent/BrowserSkill"
     },
     "NVIDIA/auto-ontology": {
-      "stars": 21156,
+      "stars": 21171,
       "url": "https://github.com/NVIDIA/auto-ontology"
     },
     "infiniflow/ragflow": {
-      "stars": 96741,
+      "stars": 96958,
       "url": "https://github.com/infiniflow/ragflow"
     },
     "firecrawl/anydoc": {
-      "stars": 24127,
+      "stars": 24129,
       "url": "https://github.com/firecrawl/anydoc"
     },
     "google/adk-python": {
-      "stars": 22883,
+      "stars": 22886,
       "url": "https://github.com/google/adk-python"
     },
     "evalstate/fast-agent": {
-      "stars": 4022,
+      "stars": 4021,
       "url": "https://github.com/evalstate/fast-agent"
     },
     "zauberzeug/nicegui": {
@@ -1592,13 +1592,13 @@
       "title": "fix(cli): preserve commas in individual upload metadata values",
       "html_url": "https://github.com/Tencent/WeKnora/pull/5903",
       "repository_url": "https://api.github.com/repos/Tencent/WeKnora",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/Tencent/WeKnora/pulls/5903",
         "html_url": "https://github.com/Tencent/WeKnora/pull/5903",
         "diff_url": "https://github.com/Tencent/WeKnora/pull/5903.diff",
         "patch_url": "https://github.com/Tencent/WeKnora/pull/5903.patch",
-        "merged_at": null
+        "merged_at": "2026-12-30T03:46:59Z"
       }
     },
     {
@@ -2600,7 +2600,7 @@
       "title": "fix(recall): isolate cached results by effective token budget",
       "html_url": "https://github.com/TencentCloud/octop-memory/pull/122",
       "repository_url": "https://api.github.com/repos/TencentCloud/octop-memory",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/TencentCloud/octop-memory/pulls/122",
         "html_url": "https://github.com/TencentCloud/octop-memory/pull/122",
@@ -2628,7 +2628,7 @@
       "title": "fix(extractor): preserve code fences inside quoted JSON evidence",
       "html_url": "https://github.com/TencentCloud/octop-memory/pull/133",
       "repository_url": "https://api.github.com/repos/TencentCloud/octop-memory",
-      "state": "open",
+      "state": "closed",
       "pull_request": {
         "url": "https://api.github.com/repos/TencentCloud/octop-memory/pulls/133",
         "html_url": "https://github.com/TencentCloud/octop-memory/pull/133",

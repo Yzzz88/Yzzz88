@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/feng-baobao.gif" width="480" alt="一人之下冯宝宝：他们总说我瓜，大多时候我都机智的一逼"></p>
+<p align="center"><img src="assets/asta-demon-battle.png" width="100%" alt="阿斯塔恶魔形态高燃战斗画面"></p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Nunito&amp;weight=600&amp;size=22&amp;duration=3600&amp;pause=1400&amp;color=3B91C8&amp;center=true&amp;vCenter=true&amp;width=820&amp;height=52&amp;lines=Building+reliable+AI+Agents+with+Memory%2C+Eval+and+Trace." alt="Building reliable AI Agents with Memory, Eval and Trace."></p>
 
